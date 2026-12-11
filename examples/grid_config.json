@@ -1,0 +1,25 @@
+{
+    "output": "../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/overview.mp4",
+    "grid": "4x4",
+    "save_frames": true,
+    "cell": "640x480",
+    "duration": 10,
+    "fps": 30,
+    "cells": [
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/BP_TestSensor/SceneCaptureSensor/rgb", "RGB", 2, 2],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/scenecapturecube/frames/equirectangular", "CubeMap", 1, 2],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/lidar/sweeps/", "LiDAR"],
+        
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/BP_TestSensor/DepthSensor/raw_colorized", "Depth"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/thermal/frames/colorized_legend/", "Thermal"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/optical_flow/frames/colorized/", "Optical Flow"],
+        
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/segmentation/frames/class/", "Semantic Segmentation"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/segmentation/frames/instance/", "Instance Segmentation"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/dvs/polarity_frame/", "DVS"],
+        
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/segmentation/_summary.png", "Segmentation Summary"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/imu/_summary.png", "IMU Summary"],
+        ["../../../UnrealProjects/<project>/Saved/RealisticSensors/SimpleScene/SensorSystem/analysis_output/dvs/_summary.png", "DVS Summary"]
+    ]
+}

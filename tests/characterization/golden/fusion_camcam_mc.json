@@ -1,0 +1,38 @@
+{
+  "record": {
+    "counts": {
+      "in_frame": 90136,
+      "in_front": 100398,
+      "valid_depth": 100398
+    },
+    "depth_max_cm": 500.0,
+    "resolution": {
+      "height": 1024,
+      "width": 1024
+    },
+    "source_actor": "BP_TestSensor_XAxis",
+    "source_capture_end_ns": 266666680,
+    "source_frame": 1,
+    "source_intrinsics": {
+      "cx": 512.0,
+      "cy": 512.0,
+      "fx": 512.0,
+      "fy": 512.0
+    },
+    "target_actor": "BP_TestSensor_YAxis",
+    "target_capture_end_ns": 266666680,
+    "target_frame": 1,
+    "target_intrinsics": {
+      "cx": 512.0,
+      "cy": 512.0,
+      "fx": 512.0,
+      "fy": 512.0
+    },
+    "timestamp_delta_ns": 0,
+    "tolerance_ns": 33333335
+  },
+  "tree": [
+    "camcam_reprojection/000001.png",
+    "reprojection.json"
+  ]
+}

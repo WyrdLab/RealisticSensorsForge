@@ -1,0 +1,936 @@
+{
+  "annotations": {
+    "BP_TestSensor/ThermalSensor/annotations/raw/000001.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            0,
+            109,
+            60,
+            178
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.575,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.007992,
+          "in_frame_fraction": null,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 2455,
+          "truncated": null
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            38,
+            267,
+            162,
+            357
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.938,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.034746,
+          "in_frame_fraction": null,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 10674,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            76,
+            200,
+            124,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.791,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005553,
+          "in_frame_fraction": null,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1706,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            193,
+            200,
+            238,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.774,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005101,
+          "in_frame_fraction": null,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 1567,
+          "truncated": null
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.895,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.410169,
+          "in_frame_fraction": null,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 126004,
+          "truncated": null
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          5.000000717700459,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 250000013,
+      "capture_start_ns": 250000013,
+      "frame": 1,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": "raw_colorized",
+      "schema_version": 2,
+      "source_frame": 1,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "ThermalSensor",
+      "target_stream": "raw",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": null
+    },
+    "BP_TestSensor/ThermalSensor/annotations/raw/000002.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            0,
+            110,
+            61,
+            178
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.573,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.007985,
+          "in_frame_fraction": null,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 2453,
+          "truncated": null
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            39,
+            267,
+            163,
+            357
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.938,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.03473,
+          "in_frame_fraction": null,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 10669,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            76,
+            200,
+            125,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.773,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005534,
+          "in_frame_fraction": null,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1700,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            194,
+            200,
+            239,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.771,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005078,
+          "in_frame_fraction": null,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 1560,
+          "truncated": null
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.895,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.410179,
+          "in_frame_fraction": null,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 126007,
+          "truncated": null
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          6.422223967092577,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 283333348,
+      "capture_start_ns": 283333348,
+      "frame": 2,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": "raw_colorized",
+      "schema_version": 2,
+      "source_frame": 2,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "ThermalSensor",
+      "target_stream": "raw",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": null
+    },
+    "BP_TestSensor/ThermalSensor/annotations/raw/000003.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            0,
+            112,
+            61,
+            177
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.592,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.007884,
+          "in_frame_fraction": null,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 2422,
+          "truncated": null
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            40,
+            267,
+            164,
+            357
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.937,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.03471,
+          "in_frame_fraction": null,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 10663,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            77,
+            200,
+            125,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.788,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005531,
+          "in_frame_fraction": null,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1699,
+          "truncated": null
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            195,
+            200,
+            239,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.788,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.005078,
+          "in_frame_fraction": null,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 1560,
+          "truncated": null
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": null,
+          "bbox_fill": 0.895,
+          "box_3d": null,
+          "box_3d_source": null,
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": null,
+          "distance_cm": null,
+          "image_fraction": 0.410192,
+          "in_frame_fraction": null,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 126011,
+          "truncated": null
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          8.022223832085729,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 316666683,
+      "capture_start_ns": 316666683,
+      "frame": 3,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": "raw_colorized",
+      "schema_version": 2,
+      "source_frame": 3,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "ThermalSensor",
+      "target_stream": "raw",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": null
+    }
+  },
+  "index": {
+    "box_source": "auto",
+    "class_list": [
+      {
+        "class_id": 0,
+        "class_name": "None",
+        "color_rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Road",
+        "color_rgb": [
+          128,
+          64,
+          128
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Sidewalk",
+        "color_rgb": [
+          244,
+          35,
+          232
+        ]
+      },
+      {
+        "class_id": 3,
+        "class_name": "Building",
+        "color_rgb": [
+          70,
+          70,
+          70
+        ]
+      },
+      {
+        "class_id": 4,
+        "class_name": "Wall",
+        "color_rgb": [
+          102,
+          102,
+          156
+        ]
+      },
+      {
+        "class_id": 5,
+        "class_name": "Fence",
+        "color_rgb": [
+          190,
+          153,
+          153
+        ]
+      },
+      {
+        "class_id": 6,
+        "class_name": "Pole",
+        "color_rgb": [
+          153,
+          153,
+          153
+        ]
+      },
+      {
+        "class_id": 7,
+        "class_name": "TrafficLight",
+        "color_rgb": [
+          250,
+          170,
+          30
+        ]
+      },
+      {
+        "class_id": 8,
+        "class_name": "TrafficSign",
+        "color_rgb": [
+          220,
+          220,
+          0
+        ]
+      },
+      {
+        "class_id": 9,
+        "class_name": "Vegetation",
+        "color_rgb": [
+          107,
+          142,
+          35
+        ]
+      },
+      {
+        "class_id": 10,
+        "class_name": "Terrain",
+        "color_rgb": [
+          152,
+          251,
+          152
+        ]
+      },
+      {
+        "class_id": 11,
+        "class_name": "Sky",
+        "color_rgb": [
+          70,
+          130,
+          180
+        ]
+      },
+      {
+        "class_id": 12,
+        "class_name": "Pedestrian",
+        "color_rgb": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "class_id": 13,
+        "class_name": "Rider",
+        "color_rgb": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "class_id": 14,
+        "class_name": "Car",
+        "color_rgb": [
+          0,
+          0,
+          142
+        ]
+      },
+      {
+        "class_id": 15,
+        "class_name": "Truck",
+        "color_rgb": [
+          0,
+          0,
+          70
+        ]
+      },
+      {
+        "class_id": 16,
+        "class_name": "Bus",
+        "color_rgb": [
+          0,
+          60,
+          100
+        ]
+      },
+      {
+        "class_id": 17,
+        "class_name": "Train",
+        "color_rgb": [
+          0,
+          80,
+          100
+        ]
+      },
+      {
+        "class_id": 18,
+        "class_name": "Motorcycle",
+        "color_rgb": [
+          0,
+          0,
+          230
+        ]
+      },
+      {
+        "class_id": 19,
+        "class_name": "Bicycle",
+        "color_rgb": [
+          119,
+          11,
+          32
+        ]
+      },
+      {
+        "class_id": 20,
+        "class_name": "Static",
+        "color_rgb": [
+          110,
+          190,
+          160
+        ]
+      },
+      {
+        "class_id": 21,
+        "class_name": "Dynamic",
+        "color_rgb": [
+          170,
+          120,
+          50
+        ]
+      },
+      {
+        "class_id": 22,
+        "class_name": "Other",
+        "color_rgb": [
+          55,
+          90,
+          80
+        ]
+      },
+      {
+        "class_id": 23,
+        "class_name": "Water",
+        "color_rgb": [
+          45,
+          60,
+          150
+        ]
+      },
+      {
+        "class_id": 24,
+        "class_name": "RoadLine",
+        "color_rgb": [
+          157,
+          234,
+          50
+        ]
+      },
+      {
+        "class_id": 25,
+        "class_name": "Ground",
+        "color_rgb": [
+          81,
+          0,
+          81
+        ]
+      },
+      {
+        "class_id": 26,
+        "class_name": "Bridge",
+        "color_rgb": [
+          150,
+          100,
+          100
+        ]
+      },
+      {
+        "class_id": 27,
+        "class_name": "RailTrack",
+        "color_rgb": [
+          230,
+          150,
+          140
+        ]
+      },
+      {
+        "class_id": 28,
+        "class_name": "GuardRail",
+        "color_rgb": [
+          180,
+          165,
+          180
+        ]
+      }
+    ],
+    "draw": [
+      "2d"
+    ],
+    "filters": {
+      "actors": [],
+      "actors_resolved": [],
+      "classes": [],
+      "classes_resolved": [],
+      "components": [],
+      "components_resolved": [],
+      "exclude_actors": [],
+      "exclude_actors_resolved": [],
+      "exclude_classes": [],
+      "exclude_classes_resolved": [],
+      "instances": [],
+      "instances_resolved": [],
+      "min_bbox_area": 0,
+      "min_pixels": 0
+    },
+    "frame_range": [
+      1,
+      3
+    ],
+    "label": [],
+    "mask_tint": false,
+    "partial": false,
+    "schema_version": 2,
+    "selection": "explicit",
+    "source_sensor": "SemanticSegmentationSensor",
+    "targets": [
+      {
+        "actor": "BP_TestSensor",
+        "alignment": "identical",
+        "annotations": 15,
+        "box_source": "raster",
+        "frames_available": 3,
+        "frames_dropped": 0,
+        "frames_processed": 3,
+        "frames_skipped": 0,
+        "kind": "thermal",
+        "overlay_missing": 0,
+        "overlay_stream": "raw_colorized",
+        "rows_culled_absent": 0,
+        "rows_culled_behind": 0,
+        "rows_culled_offscreen": 0,
+        "sensor": "ThermalSensor",
+        "status": "ok",
+        "target": "BP_TestSensor/ThermalSensor",
+        "target_stream": "raw"
+      }
+    ],
+    "tolerance_ns": 0,
+    "totals": {
+      "annotations": 15,
+      "frames_dropped": 0,
+      "targets_error": 0,
+      "targets_ok": 1,
+      "targets_skipped": 0
+    }
+  },
+  "summaries": {
+    "BP_TestSensor/ThermalSensor": {
+      "actor": "BP_TestSensor",
+      "filters": {
+        "actors": [],
+        "actors_resolved": [],
+        "classes": [],
+        "classes_resolved": [],
+        "components": [],
+        "components_resolved": [],
+        "exclude_actors": [],
+        "exclude_actors_resolved": [],
+        "exclude_classes": [],
+        "exclude_classes_resolved": [],
+        "instances": [],
+        "instances_resolved": [],
+        "min_bbox_area": 0,
+        "min_pixels": 0
+      },
+      "kind": "thermal",
+      "sensor": "ThermalSensor",
+      "source_sensor": "SemanticSegmentationSensor",
+      "streams": {
+        "raw": {
+          "alignment": "identical",
+          "annotations": 15,
+          "box_source": "raster",
+          "frames_available": 3,
+          "frames_dropped": 0,
+          "frames_processed": 3,
+          "frames_skipped": 0,
+          "image_size": [
+            640,
+            480
+          ],
+          "instances": {
+            "3": {
+              "actor_name": "CubeA4",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "4": {
+              "actor_name": "CubeA",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "6": {
+              "actor_name": "SphereHot",
+              "class_id": 1,
+              "class_name": "Road"
+            },
+            "7": {
+              "actor_name": "SphereCold",
+              "class_id": 1,
+              "class_name": "Road"
+            },
+            "8": {
+              "actor_name": "Plane",
+              "class_id": 4,
+              "class_name": "Wall"
+            }
+          },
+          "overlay_missing": 0,
+          "overlay_stream": "raw_colorized",
+          "per_frame_counts": {
+            "1": 5,
+            "2": 5,
+            "3": 5
+          },
+          "rows_culled_absent": 0,
+          "rows_culled_behind": 0,
+          "rows_culled_offscreen": 0,
+          "status": "ok"
+        }
+      },
+      "target": "BP_TestSensor/ThermalSensor",
+      "tolerance_ns": 0
+    }
+  },
+  "tree": [
+    "BP_TestSensor/ThermalSensor/_summary.json",
+    "BP_TestSensor/ThermalSensor/annotations/raw/000001.json",
+    "BP_TestSensor/ThermalSensor/annotations/raw/000002.json",
+    "BP_TestSensor/ThermalSensor/annotations/raw/000003.json",
+    "BP_TestSensor/ThermalSensor/annotations/raw/_frame_manifest.json",
+    "BP_TestSensor/ThermalSensor/raw_colorized_2d/000001.png",
+    "BP_TestSensor/ThermalSensor/raw_colorized_2d/000002.png",
+    "BP_TestSensor/ThermalSensor/raw_colorized_2d/000003.png",
+    "BP_TestSensor/ThermalSensor/raw_colorized_2d/_frame_manifest.json",
+    "_index.json"
+  ]
+}

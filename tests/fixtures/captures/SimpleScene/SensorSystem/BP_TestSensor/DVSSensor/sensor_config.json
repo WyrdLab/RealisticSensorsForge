@@ -1,0 +1,98 @@
+{
+	"sensor_name": "DVSSensor",
+	"sensor_type": "ESensorType::DVSCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 640,
+		"height": 480
+	},
+	"intrinsics":
+	{
+		"fx": 320,
+		"fy": 320,
+		"cx": 320,
+		"cy": 240,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			320,
+			0,
+			320,
+			0,
+			320,
+			240,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 0,
+	"is_hdr": true,
+	"async_readback_enabled": false,
+	"async_warmup_frames": 2,
+	"dvs_config":
+	{
+		"positive_threshold": 0.30000001192092896,
+		"negative_threshold": 0.30000001192092896,
+		"sigma_positive": 0,
+		"sigma_negative": 0,
+		"refractory_period_ns": 1000000,
+		"use_log_intensity": true,
+		"log_epsilon": 0.0010000000474974513,
+		"processing_mode": "EDVSProcessingMode::Auto",
+		"readback_mode": "EDVSReadbackMode::Async",
+		"max_events_per_frame": 1000000,
+		"timestamp_mode": "EDVSTimestampMode::RateBased",
+		"timestamp_seeding": "EDVSTimestampSeeding::PerFrame",
+		"sigma_timestamp": 0.20000000298023224,
+		"timestamp_seed": 54321,
+		"threshold_mismatch_seed": 12345,
+		"enable_diagnostic_log": false
+	},
+	"outputs": [
+		{
+			"enabled": true,
+			"subfolder": "raw",
+			"output_type": "EDVSOutputType::EventsCSV"
+		},
+		{
+			"enabled": true,
+			"subfolder": "raw_colorized",
+			"output_type": "EDVSOutputType::Visualization",
+			"format": "EImageExportFormat::PNG"
+		},
+		{
+			"enabled": true,
+			"subfolder": "rgb",
+			"output_type": "EDVSOutputType::SourceRGB",
+			"format": "EImageExportFormat::PNG"
+		}
+	],
+	"visualization_colors":
+	{
+		"positive_event_rgb": [
+			0,
+			0,
+			255
+		],
+		"negative_event_rgb": [
+			255,
+			0,
+			0
+		],
+		"background_rgb": [
+			0,
+			0,
+			0
+		]
+	},
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"rgb",
+		"metadata"
+	],
+	"output_files": []
+}

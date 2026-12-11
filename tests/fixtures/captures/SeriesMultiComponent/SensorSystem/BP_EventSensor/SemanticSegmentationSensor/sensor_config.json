@@ -1,0 +1,265 @@
+{
+	"sensor_name": "SemanticSegmentationSensor",
+	"sensor_type": "ESensorType::SemanticCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 640,
+		"height": 480
+	},
+	"intrinsics":
+	{
+		"fx": 502.29934692382812,
+		"fy": 502.29934692382812,
+		"cx": 320,
+		"cy": 240,
+		"fov_degrees": 65,
+		"camera_matrix": [
+			502.29934692382812,
+			0,
+			320,
+			0,
+			502.29934692382812,
+			240,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 8,
+	"is_hdr": true,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 3,
+	"semantic_config":
+	{
+		"palette": "",
+		"class_list": [
+			{
+				"class_id": 0,
+				"class_name": "None",
+				"color_rgb": [
+					0,
+					0,
+					0
+				]
+			},
+			{
+				"class_id": 1,
+				"class_name": "Cylinder_30B",
+				"color_rgb": [
+					230,
+					58,
+					58
+				]
+			},
+			{
+				"class_id": 2,
+				"class_name": "Cylinder_30G",
+				"color_rgb": [
+					48,
+					190,
+					73
+				]
+			},
+			{
+				"class_id": 3,
+				"class_name": "Cylinder_48X",
+				"color_rgb": [
+					81,
+					38,
+					150
+				]
+			},
+			{
+				"class_id": 4,
+				"class_name": "Cylinder_48Y",
+				"color_rgb": [
+					150,
+					106,
+					38
+				]
+			},
+			{
+				"class_id": 5,
+				"class_name": "Block_Concrete",
+				"color_rgb": [
+					58,
+					230,
+					198
+				]
+			},
+			{
+				"class_id": 6,
+				"class_name": "Block_Wood",
+				"color_rgb": [
+					190,
+					48,
+					188
+				]
+			},
+			{
+				"class_id": 7,
+				"class_name": "ForkLift",
+				"color_rgb": [
+					156,
+					190,
+					48
+				]
+			},
+			{
+				"class_id": 8,
+				"class_name": "ForkLiftForks",
+				"color_rgb": [
+					38,
+					100,
+					150
+				]
+			},
+			{
+				"class_id": 9,
+				"class_name": "Truck",
+				"color_rgb": [
+					230,
+					58,
+					118
+				]
+			},
+			{
+				"class_id": 10,
+				"class_name": "Car",
+				"color_rgb": [
+					79,
+					230,
+					58
+				]
+			},
+			{
+				"class_id": 11,
+				"class_name": "Tree",
+				"color_rgb": [
+					59,
+					48,
+					190
+				]
+			},
+			{
+				"class_id": 12,
+				"class_name": "Road",
+				"color_rgb": [
+					190,
+					91,
+					48
+				]
+			},
+			{
+				"class_id": 13,
+				"class_name": "Ground",
+				"color_rgb": [
+					38,
+					150,
+					95
+				]
+			},
+			{
+				"class_id": 14,
+				"class_name": "Building",
+				"color_rgb": [
+					180,
+					58,
+					230
+				]
+			},
+			{
+				"class_id": 15,
+				"class_name": "Fence",
+				"color_rgb": [
+					230,
+					219,
+					58
+				]
+			},
+			{
+				"class_id": 16,
+				"class_name": "Pallet",
+				"color_rgb": [
+					48,
+					170,
+					190
+				]
+			},
+			{
+				"class_id": 17,
+				"class_name": "LoadA",
+				"color_rgb": [
+					150,
+					38,
+					111
+				]
+			},
+			{
+				"class_id": 18,
+				"class_name": "LoadB",
+				"color_rgb": [
+					86,
+					150,
+					38
+				]
+			},
+			{
+				"class_id": 19,
+				"class_name": "LoadC",
+				"color_rgb": [
+					58,
+					97,
+					230
+				]
+			}
+		],
+		"outputs": [
+			{
+				"enabled": true,
+				"subfolder": "raw",
+				"output_type": "ESemanticOutputType::ClassID",
+				"format": "EImageExportFormat::PNG"
+			},
+			{
+				"enabled": true,
+				"subfolder": "raw_colorized",
+				"output_type": "ESemanticOutputType::Colorized",
+				"format": "EImageExportFormat::PNG"
+			},
+			{
+				"enabled": true,
+				"subfolder": "raw_instance",
+				"output_type": "ESemanticOutputType::InstanceID",
+				"format": "EImageExportFormat::PNG"
+			}
+		],
+		"stencil_material": "/RealisticSensors/Materials/MI_SemanticStencil.MI_SemanticStencil",
+		"realtime_rt_enabled": true,
+		"auto_label_on_init": true,
+		"auto_label_tag_prefix": "RS_Seg=",
+		"instance_output_enabled": true,
+		"instance_count": 0,
+		"actor_count": 0,
+		"auto_track_instances": true,
+		"instance_method": "dual_pass",
+		"schema_version": 2,
+		"instance_unit": "component"
+	},
+	"component_pose_epsilon":
+	{
+		"location_cm": 0.0099999997764825821,
+		"rotation_deg": 0.0099999997764825821,
+		"scale": 9.9999997473787516e-05
+	},
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"raw_instance",
+		"metadata"
+	],
+	"output_files": []
+}

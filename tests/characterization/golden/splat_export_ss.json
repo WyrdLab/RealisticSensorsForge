@@ -1,0 +1,227 @@
+{
+  "cameras": [
+    {
+      "h": 480,
+      "id": 1,
+      "model": "PINHOLE",
+      "params": [
+        320.0,
+        320.0,
+        320.0,
+        240.0
+      ],
+      "w": 640
+    }
+  ],
+  "cloud": {
+    "bbox_max": [
+      57.243401999999975,
+      57.19976843273702,
+      5.729797
+    ],
+    "bbox_min": [
+      -8.129341999999989,
+      -57.33221290653904,
+      0.0
+    ],
+    "color_max": [
+      128,
+      128,
+      128
+    ],
+    "color_min": [
+      128,
+      128,
+      128
+    ],
+    "count": 39750,
+    "mean": [
+      1.156628703043641,
+      0.09306466719277952,
+      1.7766770818867943
+    ]
+  },
+  "images": [
+    {
+      "camera_id": 1,
+      "id": 1,
+      "name": "BP_TestSensor_SceneCaptureSensor_000001.png",
+      "qvec": [
+        0.4999999999999999,
+        0.4999999999999999,
+        0.5000000000000002,
+        -0.5000000000000001
+      ],
+      "tvec": [
+        0.056888902036007466,
+        3.0,
+        -6.96688117854039e-18
+      ]
+    },
+    {
+      "camera_id": 1,
+      "id": 2,
+      "name": "BP_TestSensor_SceneCaptureSensor_000002.png",
+      "qvec": [
+        0.4999999999999999,
+        0.4999999999999999,
+        0.5000000000000002,
+        -0.5000000000000001
+      ],
+      "tvec": [
+        0.07200001105957196,
+        3.0,
+        -8.817458308267884e-18
+      ]
+    },
+    {
+      "camera_id": 1,
+      "id": 3,
+      "name": "BP_TestSensor_SceneCaptureSensor_000003.png",
+      "qvec": [
+        0.4999999999999999,
+        0.4999999999999999,
+        0.5000000000000002,
+        -0.5000000000000001
+      ],
+      "tvec": [
+        0.08888890653906852,
+        3.0,
+        -1.0885751487277852e-17
+      ]
+    }
+  ],
+  "record": {
+    "cameras": [
+      {
+        "cx": 320.0,
+        "cy": 240.0,
+        "fx": 320.0,
+        "fy": 320.0,
+        "height": 480,
+        "id": 1,
+        "width": 640
+      }
+    ],
+    "counts": {
+      "cameras": 1,
+      "images": 3,
+      "points": 39750
+    },
+    "formats": [
+      "colmap",
+      "nerfstudio"
+    ],
+    "images_copied": true,
+    "max_points": null,
+    "world_frame": "right-handed metres (Phi: UE LH cm, Y-flip + /100)"
+  },
+  "transforms": {
+    "camera_model": "OPENCV",
+    "cx": 320.0,
+    "cy": 240.0,
+    "fl_x": 320.0,
+    "fl_y": 320.0,
+    "frames": [
+      {
+        "file_path": "images/BP_TestSensor_SceneCaptureSensor_000001.png",
+        "transform_matrix": [
+          [
+            -6.661338147750939e-16,
+            -1.1102230246251565e-16,
+            1.0,
+            -3.021381672344751e-16
+          ],
+          [
+            1.0,
+            0.0,
+            5.551115123125783e-16,
+            -0.056888902036007466
+          ],
+          [
+            1.1102230246251565e-16,
+            1.0,
+            2.220446049250313e-16,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "file_path": "images/BP_TestSensor_SceneCaptureSensor_000002.png",
+        "transform_matrix": [
+          [
+            -6.661338147750939e-16,
+            -1.1102230246251565e-16,
+            1.0,
+            -2.939227236648532e-16
+          ],
+          [
+            1.0,
+            0.0,
+            5.551115123125783e-16,
+            -0.07200001105957196
+          ],
+          [
+            1.1102230246251565e-16,
+            1.0,
+            2.220446049250313e-16,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      {
+        "file_path": "images/BP_TestSensor_SceneCaptureSensor_000003.png",
+        "transform_matrix": [
+          [
+            -6.661338147750939e-16,
+            -1.1102230246251565e-16,
+            1.0,
+            -2.847407524707683e-16
+          ],
+          [
+            1.0,
+            0.0,
+            5.551115123125783e-16,
+            -0.08888890653906852
+          ],
+          [
+            1.1102230246251565e-16,
+            1.0,
+            2.220446049250313e-16,
+            3.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ]
+      }
+    ],
+    "h": 480,
+    "w": 640
+  },
+  "tree": [
+    "images/BP_TestSensor_SceneCaptureSensor_000001.png",
+    "images/BP_TestSensor_SceneCaptureSensor_000002.png",
+    "images/BP_TestSensor_SceneCaptureSensor_000003.png",
+    "sparse/0/cameras.txt",
+    "sparse/0/images.txt",
+    "sparse/0/points3D.txt",
+    "splat_export.json",
+    "transforms.json"
+  ]
+}

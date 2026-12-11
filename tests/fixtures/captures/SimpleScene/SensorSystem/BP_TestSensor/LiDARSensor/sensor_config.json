@@ -1,0 +1,54 @@
+{
+	"sensor_name": "LiDARSensor",
+	"sensor_type": "ESensorType::LiDAR",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"metadata_subfolder": "metadata",
+	"preset": "None",
+	"scan_config":
+	{
+		"scan_mode": "EScanMode::Rotating",
+		"channels": 16,
+		"upper_fov_deg": 15,
+		"lower_fov_deg": -15,
+		"horizontal_fov_deg": 360,
+		"rotation_frequency_hz": 10,
+		"points_per_second": 300000,
+		"max_range_m": 100,
+		"min_range_m": 0.5
+	},
+	"noise_config":
+	{
+		"range_noise_sigma_cm": 0,
+		"drop_off_rate": 0,
+		"drop_off_intensity_limit": 0,
+		"atmosphere_attenuation_rate": 0.0040000001899898052
+	},
+	"label_config":
+	{
+		"semantic_labels_enabled": true,
+		"palette": "CARLA"
+	},
+	"units":
+	{
+		"position": "meters (export)",
+		"normals": "unit vector, world space",
+		"intensity": "normalized 0-1, Lambertian",
+		"incidence_angle": "radians [0, PI/2]",
+		"coordinate_system": "sensor_local_rh_xfwd (KITTI convention)"
+	},
+	"outputs": [
+		{
+			"enabled": true,
+			"subfolder": "raw",
+			"type": "ELiDAROutputType::PointCloudCSV"
+		},
+		{
+			"enabled": true,
+			"subfolder": "raw_labeled",
+			"type": "ELiDAROutputType::SemanticLabels"
+		}
+	],
+	"output_files": []
+}

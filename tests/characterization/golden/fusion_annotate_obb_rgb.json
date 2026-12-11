@@ -1,0 +1,2252 @@
+{
+  "annotations": {
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000001.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            0,
+            109,
+            60,
+            178
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            -46.4052,
+            103.8979,
+            61.3519,
+            181.3519
+          ],
+          "bbox_fill": 0.575,
+          "box_3d": {
+            "center": [
+              -710.0,
+              690.0,
+              510.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              45.000002
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              61.3519,
+              151.5789
+            ],
+            [
+              31.5789,
+              121.806
+            ],
+            [
+              31.5789,
+              181.3519
+            ],
+            [
+              1.806,
+              151.5789
+            ],
+            [
+              22.1628,
+              138.1818
+            ],
+            [
+              -12.1212,
+              103.8979
+            ],
+            [
+              -12.1212,
+              172.4658
+            ],
+            [
+              -46.4052,
+              138.1818
+            ]
+          ],
+          "distance_cm": 1008.6749,
+          "image_fraction": 0.007992,
+          "in_frame_fraction": 0.569354,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 2455,
+          "truncated": 0.430646
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            38,
+            267,
+            162,
+            357
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            37.8624,
+            266.7467,
+            163.0669,
+            357.9443
+          ],
+          "bbox_fill": 0.938,
+          "box_3d": {
+            "center": [
+              -430.544806,
+              290.607668,
+              209.769505
+            ],
+            "extent": [
+              49.947615,
+              49.947615,
+              49.947615
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -0.083816,
+              0.0,
+              -0.062862
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              163.0417,
+              333.3299
+            ],
+            [
+              163.0669,
+              266.8197
+            ],
+            [
+              96.5232,
+              333.2569
+            ],
+            [
+              96.5282,
+              266.7467
+            ],
+            [
+              121.8528,
+              357.9443
+            ],
+            [
+              121.8689,
+              273.9833
+            ],
+            [
+              37.8786,
+              357.8522
+            ],
+            [
+              37.8624,
+              273.8911
+            ]
+          ],
+          "distance_cm": 524.4827,
+          "image_fraction": 0.034746,
+          "in_frame_fraction": 1.0,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 10674,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            76,
+            200,
+            124,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            63.5294,
+            197.6471,
+            137.4359,
+            244.7059
+          ],
+          "bbox_fill": 0.791,
+          "box_3d": {
+            "center": [
+              -730.0,
+              500.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              137.4359,
+              244.1026
+            ],
+            [
+              137.4359,
+              203.0769
+            ],
+            [
+              96.4103,
+              244.1026
+            ],
+            [
+              96.4103,
+              203.0769
+            ],
+            [
+              110.5882,
+              244.7059
+            ],
+            [
+              110.5882,
+              197.6471
+            ],
+            [
+              63.5294,
+              244.7059
+            ],
+            [
+              63.5294,
+              197.6471
+            ]
+          ],
+          "distance_cm": 882.9071,
+          "image_fraction": 0.005553,
+          "in_frame_fraction": 1.0,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1706,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            193,
+            200,
+            238,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            185.8824,
+            197.6471,
+            244.1026,
+            244.7059
+          ],
+          "bbox_fill": 0.774,
+          "box_3d": {
+            "center": [
+              -730.0,
+              240.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              244.1026,
+              244.1026
+            ],
+            [
+              244.1026,
+              203.0769
+            ],
+            [
+              203.0769,
+              244.1026
+            ],
+            [
+              203.0769,
+              203.0769
+            ],
+            [
+              232.9412,
+              244.7059
+            ],
+            [
+              232.9412,
+              197.6471
+            ],
+            [
+              185.8824,
+              244.7059
+            ],
+            [
+              185.8824,
+              197.6471
+            ]
+          ],
+          "distance_cm": 767.9355,
+          "image_fraction": 0.005101,
+          "in_frame_fraction": 1.0,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 1567,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            -1869.589,
+            152.3288,
+            2513.9726,
+            590.6849
+          ],
+          "bbox_fill": 0.895,
+          "box_3d": {
+            "center": [
+              -730.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              500.0,
+              5000.0,
+              0.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -90.0,
+              -0.0,
+              0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              2513.9726,
+              152.3288
+            ],
+            [
+              2513.9726,
+              152.3288
+            ],
+            [
+              -1869.589,
+              152.3288
+            ],
+            [
+              -1869.589,
+              152.3288
+            ],
+            [
+              2513.9726,
+              590.6849
+            ],
+            [
+              2513.9726,
+              590.6849
+            ],
+            [
+              -1869.589,
+              590.6849
+            ],
+            [
+              -1869.589,
+              590.6849
+            ]
+          ],
+          "distance_cm": 789.256,
+          "image_fraction": 0.410169,
+          "in_frame_fraction": 0.109135,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 126004,
+          "truncated": 0.890865
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          5.000000717700459,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 250000013,
+      "capture_start_ns": 250000013,
+      "frame": 1,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": null,
+      "schema_version": 2,
+      "source_frame": 1,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "SceneCaptureSensor",
+      "target_stream": "rgb",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": 1
+    },
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000150.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA2",
+          "bbox_2d": [
+            265,
+            258,
+            311,
+            305
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            264.6559,
+            256.4103,
+            312.7769,
+            305.8824
+          ],
+          "bbox_fill": 0.329,
+          "box_3d": {
+            "center": [
+              -730.0,
+              920.0,
+              210.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              312.7769,
+              297.4359
+            ],
+            [
+              312.7769,
+              256.4103
+            ],
+            [
+              271.7513,
+              297.4359
+            ],
+            [
+              271.7513,
+              256.4103
+            ],
+            [
+              311.7147,
+              305.8824
+            ],
+            [
+              311.7147,
+              258.8235
+            ],
+            [
+              264.6559,
+              305.8824
+            ],
+            [
+              264.6559,
+              258.8235
+            ]
+          ],
+          "distance_cm": 738.6275,
+          "image_fraction": 0.002419,
+          "in_frame_fraction": 1.0,
+          "instance_id": 1,
+          "occluded": null,
+          "pixels": 743,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA3",
+          "bbox_2d": [
+            206,
+            270,
+            306,
+            375
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            205.9576,
+            269.7674,
+            306.8977,
+            375.7576
+          ],
+          "bbox_fill": 0.983,
+          "box_3d": {
+            "center": [
+              -380.0,
+              920.0,
+              210.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              306.8977,
+              344.186
+            ],
+            [
+              306.8977,
+              269.7674
+            ],
+            [
+              232.4791,
+              344.186
+            ],
+            [
+              232.4791,
+              269.7674
+            ],
+            [
+              302.9273,
+              375.7576
+            ],
+            [
+              302.9273,
+              278.7879
+            ],
+            [
+              205.9576,
+              375.7576
+            ],
+            [
+              205.9576,
+              278.7879
+            ]
+          ],
+          "distance_cm": 396.3213,
+          "image_fraction": 0.034258,
+          "in_frame_fraction": 1.0,
+          "instance_id": 2,
+          "occluded": null,
+          "pixels": 10524,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            360,
+            106,
+            430,
+            176
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            360.3111,
+            105.8643,
+            431.0539,
+            179.6441
+          ],
+          "bbox_fill": 0.584,
+          "box_3d": {
+            "center": [
+              -710.0,
+              690.0,
+              510.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -64.499966
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              378.438,
+              179.6441
+            ],
+            [
+              416.4415,
+              161.5173
+            ],
+            [
+              360.3111,
+              141.6406
+            ],
+            [
+              398.3147,
+              123.5138
+            ],
+            [
+              387.2922,
+              170.4993
+            ],
+            [
+              431.0539,
+              149.626
+            ],
+            [
+              366.4189,
+              126.7376
+            ],
+            [
+              410.1806,
+              105.8643
+            ]
+          ],
+          "distance_cm": 758.0051,
+          "image_fraction": 0.009587,
+          "in_frame_fraction": 1.0,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 2945,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            460,
+            304,
+            517,
+            354
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            460.247,
+            303.5362,
+            518.4484,
+            355.0494
+          ],
+          "bbox_fill": 0.623,
+          "box_3d": {
+            "center": [
+              -635.47013,
+              519.178221,
+              123.07033
+            ],
+            "extent": [
+              30.243257,
+              30.243257,
+              30.243257
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -31.610789,
+              0.0,
+              -23.708092
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              483.6073,
+              331.4878
+            ],
+            [
+              502.7958,
+              312.4444
+            ],
+            [
+              460.247,
+              323.3286
+            ],
+            [
+              478.7585,
+              303.5362
+            ],
+            [
+              496.9719,
+              355.0494
+            ],
+            [
+              518.4484,
+              335.5122
+            ],
+            [
+              471.9397,
+              346.6959
+            ],
+            [
+              492.6471,
+              326.324
+            ]
+          ],
+          "distance_cm": 739.0257,
+          "image_fraction": 0.006003,
+          "in_frame_fraction": 1.0,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 1844,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "BP_ConfigTester",
+          "bbox_2d": [
+            376,
+            344,
+            432,
+            402
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            372.0096,
+            336.5079,
+            442.2,
+            415.0943
+          ],
+          "bbox_fill": 0.791,
+          "box_3d": {
+            "center": [
+              -580.0,
+              700.000004,
+              60.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 12,
+          "class_name": "Pedestrian",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              422.8032,
+              387.3016
+            ],
+            [
+              422.8032,
+              336.5079
+            ],
+            [
+              372.0096,
+              387.3016
+            ],
+            [
+              372.0096,
+              336.5079
+            ],
+            [
+              442.2,
+              415.0943
+            ],
+            [
+              442.2,
+              354.717
+            ],
+            [
+              381.8227,
+              415.0943
+            ],
+            [
+              381.8227,
+              354.717
+            ]
+          ],
+          "distance_cm": 645.9287,
+          "image_fraction": 0.008659,
+          "in_frame_fraction": 1.0,
+          "instance_id": 5,
+          "occluded": null,
+          "pixels": 2660,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            453,
+            200,
+            499,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            444.059,
+            197.6471,
+            509.3618,
+            244.7059
+          ],
+          "bbox_fill": 0.776,
+          "box_3d": {
+            "center": [
+              -730.0,
+              500.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              485.0846,
+              244.1026
+            ],
+            [
+              485.0846,
+              203.0769
+            ],
+            [
+              444.059,
+              244.1026
+            ],
+            [
+              444.059,
+              203.0769
+            ],
+            [
+              509.3618,
+              244.7059
+            ],
+            [
+              509.3618,
+              197.6471
+            ],
+            [
+              462.303,
+              244.7059
+            ],
+            [
+              462.303,
+              197.6471
+            ]
+          ],
+          "distance_cm": 811.5919,
+          "image_fraction": 0.005225,
+          "in_frame_fraction": 1.0,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1605,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            567,
+            200,
+            617,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            550.7257,
+            197.6471,
+            631.7147,
+            244.7059
+          ],
+          "bbox_fill": 0.793,
+          "box_3d": {
+            "center": [
+              -730.0,
+              240.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              591.7513,
+              244.1026
+            ],
+            [
+              591.7513,
+              203.0769
+            ],
+            [
+              550.7257,
+              244.1026
+            ],
+            [
+              550.7257,
+              203.0769
+            ],
+            [
+              631.7147,
+              244.7059
+            ],
+            [
+              631.7147,
+              197.6471
+            ],
+            [
+              584.6559,
+              244.7059
+            ],
+            [
+              584.6559,
+              197.6471
+            ]
+          ],
+          "distance_cm": 953.6908,
+          "image_fraction": 0.005794,
+          "in_frame_fraction": 1.0,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 1780,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            -1498.1287,
+            152.3288,
+            2885.4329,
+            590.6849
+          ],
+          "bbox_fill": 0.87,
+          "box_3d": {
+            "center": [
+              -730.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              500.0,
+              5000.0,
+              0.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -90.0,
+              -0.0,
+              0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              2885.4329,
+              152.3288
+            ],
+            [
+              2885.4329,
+              152.3288
+            ],
+            [
+              -1498.1287,
+              152.3288
+            ],
+            [
+              -1498.1287,
+              152.3288
+            ],
+            [
+              2885.4329,
+              590.6849
+            ],
+            [
+              2885.4329,
+              590.6849
+            ],
+            [
+              -1498.1287,
+              590.6849
+            ],
+            [
+              -1498.1287,
+              590.6849
+            ]
+          ],
+          "distance_cm": 1161.6691,
+          "image_fraction": 0.398695,
+          "in_frame_fraction": 0.109135,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 122479,
+          "truncated": 0.890865
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          852.3938059806824,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 3641666856,
+      "capture_start_ns": 3641666856,
+      "frame": 150,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": null,
+      "schema_version": 2,
+      "source_frame": 150,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "SceneCaptureSensor",
+      "target_stream": "rgb",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": 150
+    },
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000300.json": {
+      "alignment": "identical",
+      "annotations": [
+        {
+          "actor_name": "CubeA2",
+          "bbox_2d": [
+            333,
+            258,
+            380,
+            280
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            331.8923,
+            256.4103,
+            380.7,
+            305.8824
+          ],
+          "bbox_fill": 0.611,
+          "box_3d": {
+            "center": [
+              -730.0,
+              920.0,
+              210.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              372.9179,
+              297.4359
+            ],
+            [
+              372.9179,
+              256.4103
+            ],
+            [
+              331.8923,
+              297.4359
+            ],
+            [
+              331.8923,
+              256.4103
+            ],
+            [
+              380.7,
+              305.8824
+            ],
+            [
+              380.7,
+              258.8235
+            ],
+            [
+              333.6412,
+              305.8824
+            ],
+            [
+              333.6412,
+              258.8235
+            ]
+          ],
+          "distance_cm": 739.7561,
+          "image_fraction": 0.002194,
+          "in_frame_fraction": 1.0,
+          "instance_id": 1,
+          "occluded": null,
+          "pixels": 674,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA3",
+          "bbox_2d": [
+            342,
+            270,
+            444,
+            375
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            341.5721,
+            269.7674,
+            445.0788,
+            375.7576
+          ],
+          "bbox_fill": 0.976,
+          "box_3d": {
+            "center": [
+              -380.0,
+              920.0,
+              210.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              415.9907,
+              344.186
+            ],
+            [
+              415.9907,
+              269.7674
+            ],
+            [
+              341.5721,
+              344.186
+            ],
+            [
+              341.5721,
+              269.7674
+            ],
+            [
+              445.0788,
+              375.7576
+            ],
+            [
+              445.0788,
+              278.7879
+            ],
+            [
+              348.1091,
+              375.7576
+            ],
+            [
+              348.1091,
+              278.7879
+            ]
+          ],
+          "distance_cm": 398.4207,
+          "image_fraction": 0.034688,
+          "in_frame_fraction": 1.0,
+          "instance_id": 2,
+          "occluded": null,
+          "pixels": 10656,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA4",
+          "bbox_2d": [
+            427,
+            107,
+            500,
+            175
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            423.0619,
+            107.0471,
+            500.9469,
+            178.617
+          ],
+          "bbox_fill": 0.655,
+          "box_3d": {
+            "center": [
+              -710.0,
+              690.0,
+              510.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              159.750046
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              437.6353,
+              124.5409
+            ],
+            [
+              423.0619,
+              164.0437
+            ],
+            [
+              477.1381,
+              139.1142
+            ],
+            [
+              462.5647,
+              178.617
+            ],
+            [
+              455.4588,
+              107.0471
+            ],
+            [
+              438.6774,
+              152.5352
+            ],
+            [
+              500.9469,
+              123.8285
+            ],
+            [
+              484.1655,
+              169.3166
+            ]
+          ],
+          "distance_cm": 802.2925,
+          "image_fraction": 0.010885,
+          "in_frame_fraction": 1.0,
+          "instance_id": 3,
+          "occluded": null,
+          "pixels": 3344,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "CubeA",
+          "bbox_2d": [
+            493,
+            313,
+            539,
+            351
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            493.3752,
+            313.1577,
+            539.7834,
+            351.9846
+          ],
+          "bbox_fill": 0.596,
+          "box_3d": {
+            "center": [
+              -688.236547,
+              578.033071,
+              100.746076
+            ],
+            "extent": [
+              25.169563,
+              25.169563,
+              25.169563
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -39.728699,
+              0.0,
+              -29.796525
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 14,
+          "class_name": "Car",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              508.7367,
+              331.9293
+            ],
+            [
+              527.656,
+              320.2648
+            ],
+            [
+              493.3752,
+              325.3616
+            ],
+            [
+              512.1101,
+              313.1577
+            ],
+            [
+              519.3136,
+              351.9846
+            ],
+            [
+              539.7834,
+              340.4835
+            ],
+            [
+              503.3214,
+              345.5153
+            ],
+            [
+              523.6069,
+              333.4508
+            ]
+          ],
+          "distance_cm": 831.008,
+          "image_fraction": 0.003558,
+          "in_frame_fraction": 1.0,
+          "instance_id": 4,
+          "occluded": null,
+          "pixels": 1093,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "BP_ConfigTester",
+          "bbox_2d": [
+            455,
+            344,
+            516,
+            402
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            446.4698,
+            336.5079,
+            530.7094,
+            415.0943
+          ],
+          "bbox_fill": 0.784,
+          "box_3d": {
+            "center": [
+              -580.0,
+              700.000004,
+              60.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 12,
+          "class_name": "Pedestrian",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              497.2635,
+              387.3016
+            ],
+            [
+              497.2635,
+              336.5079
+            ],
+            [
+              446.4698,
+              387.3016
+            ],
+            [
+              446.4698,
+              336.5079
+            ],
+            [
+              530.7094,
+              415.0943
+            ],
+            [
+              530.7094,
+              354.717
+            ],
+            [
+              470.3321,
+              415.0943
+            ],
+            [
+              470.3321,
+              354.717
+            ]
+          ],
+          "distance_cm": 695.2651,
+          "image_fraction": 0.009333,
+          "in_frame_fraction": 1.0,
+          "instance_id": 5,
+          "occluded": null,
+          "pixels": 2867,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereHot",
+          "bbox_2d": [
+            517,
+            200,
+            565,
+            243
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            504.2,
+            197.6471,
+            578.3471,
+            244.7059
+          ],
+          "bbox_fill": 0.792,
+          "box_3d": {
+            "center": [
+              -730.0,
+              500.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              545.2256,
+              244.1026
+            ],
+            [
+              545.2256,
+              203.0769
+            ],
+            [
+              504.2,
+              244.1026
+            ],
+            [
+              504.2,
+              203.0769
+            ],
+            [
+              578.3471,
+              244.7059
+            ],
+            [
+              578.3471,
+              197.6471
+            ],
+            [
+              531.2882,
+              244.7059
+            ],
+            [
+              531.2882,
+              197.6471
+            ]
+          ],
+          "distance_cm": 885.1489,
+          "image_fraction": 0.00556,
+          "in_frame_fraction": 1.0,
+          "instance_id": 6,
+          "occluded": null,
+          "pixels": 1708,
+          "truncated": 0.0
+        },
+        {
+          "actor_name": "SphereCold",
+          "bbox_2d": [
+            631,
+            205,
+            639,
+            239
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            610.8667,
+            197.6471,
+            700.7,
+            244.7059
+          ],
+          "bbox_fill": 0.727,
+          "box_3d": {
+            "center": [
+              -730.0,
+              240.000004,
+              340.0
+            ],
+            "extent": [
+              50.0,
+              50.0,
+              50.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              0.0,
+              0.0,
+              -0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 1,
+          "class_name": "Road",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              651.8923,
+              244.1026
+            ],
+            [
+              651.8923,
+              203.0769
+            ],
+            [
+              610.8667,
+              244.1026
+            ],
+            [
+              610.8667,
+              203.0769
+            ],
+            [
+              700.7,
+              244.7059
+            ],
+            [
+              700.7,
+              197.6471
+            ],
+            [
+              653.6412,
+              244.7059
+            ],
+            [
+              653.6412,
+              197.6471
+            ]
+          ],
+          "distance_cm": 1053.8321,
+          "image_fraction": 0.000745,
+          "in_frame_fraction": 0.324304,
+          "instance_id": 7,
+          "occluded": null,
+          "pixels": 229,
+          "truncated": 0.675696
+        },
+        {
+          "actor_name": "Plane",
+          "bbox_2d": [
+            0,
+            152,
+            639,
+            371
+          ],
+          "bbox_2d_source": "raster",
+          "bbox_2d_unclipped": [
+            -1433.8685,
+            152.3288,
+            2949.6931,
+            590.6849
+          ],
+          "bbox_fill": 0.878,
+          "box_3d": {
+            "center": [
+              -730.0,
+              0.0,
+              0.0
+            ],
+            "extent": [
+              500.0,
+              5000.0,
+              0.0
+            ],
+            "frame": "world_ue_cm",
+            "rotation_pyr": [
+              -90.0,
+              -0.0,
+              0.0
+            ]
+          },
+          "box_3d_source": "metadata",
+          "class_id": 4,
+          "class_name": "Wall",
+          "component_name": "StaticMeshComponent0",
+          "corners_2d": [
+            [
+              2949.6931,
+              152.3288
+            ],
+            [
+              2949.6931,
+              152.3288
+            ],
+            [
+              -1433.8685,
+              152.3288
+            ],
+            [
+              -1433.8685,
+              152.3288
+            ],
+            [
+              2949.6931,
+              590.6849
+            ],
+            [
+              2949.6931,
+              590.6849
+            ],
+            [
+              -1433.8685,
+              590.6849
+            ],
+            [
+              -1433.8685,
+              590.6849
+            ]
+          ],
+          "distance_cm": 1273.1363,
+          "image_fraction": 0.402389,
+          "in_frame_fraction": 0.109135,
+          "instance_id": 8,
+          "occluded": null,
+          "pixels": 123614,
+          "truncated": 0.890865
+        }
+      ],
+      "camera": {
+        "extrinsics_4x4": [
+          -0.9999999999999996,
+          1.224646799147353e-16,
+          0.0,
+          0.0,
+          -1.224646799147353e-16,
+          -0.9999999999999996,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          998.9874958992004,
+          300.0,
+          1.0
+        ],
+        "intrinsics": {
+          "cx": 320.0,
+          "cy": 240.0,
+          "fx": 320.0,
+          "fy": 320.0
+        }
+      },
+      "capture_end_ns": 4887500254,
+      "capture_start_ns": 4887500254,
+      "frame": 300,
+      "image_size": [
+        640,
+        480
+      ],
+      "overlay_stream": null,
+      "schema_version": 2,
+      "source_frame": 300,
+      "source_sensor": "SemanticSegmentationSensor",
+      "target_actor": "BP_TestSensor",
+      "target_sensor": "SceneCaptureSensor",
+      "target_stream": "rgb",
+      "timestamp_delta_ns": 0,
+      "tracked_frame": 300
+    }
+  },
+  "index": {
+    "box_source": "auto",
+    "class_list": [
+      {
+        "class_id": 0,
+        "class_name": "None",
+        "color_rgb": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "class_id": 1,
+        "class_name": "Road",
+        "color_rgb": [
+          128,
+          64,
+          128
+        ]
+      },
+      {
+        "class_id": 2,
+        "class_name": "Sidewalk",
+        "color_rgb": [
+          244,
+          35,
+          232
+        ]
+      },
+      {
+        "class_id": 3,
+        "class_name": "Building",
+        "color_rgb": [
+          70,
+          70,
+          70
+        ]
+      },
+      {
+        "class_id": 4,
+        "class_name": "Wall",
+        "color_rgb": [
+          102,
+          102,
+          156
+        ]
+      },
+      {
+        "class_id": 5,
+        "class_name": "Fence",
+        "color_rgb": [
+          190,
+          153,
+          153
+        ]
+      },
+      {
+        "class_id": 6,
+        "class_name": "Pole",
+        "color_rgb": [
+          153,
+          153,
+          153
+        ]
+      },
+      {
+        "class_id": 7,
+        "class_name": "TrafficLight",
+        "color_rgb": [
+          250,
+          170,
+          30
+        ]
+      },
+      {
+        "class_id": 8,
+        "class_name": "TrafficSign",
+        "color_rgb": [
+          220,
+          220,
+          0
+        ]
+      },
+      {
+        "class_id": 9,
+        "class_name": "Vegetation",
+        "color_rgb": [
+          107,
+          142,
+          35
+        ]
+      },
+      {
+        "class_id": 10,
+        "class_name": "Terrain",
+        "color_rgb": [
+          152,
+          251,
+          152
+        ]
+      },
+      {
+        "class_id": 11,
+        "class_name": "Sky",
+        "color_rgb": [
+          70,
+          130,
+          180
+        ]
+      },
+      {
+        "class_id": 12,
+        "class_name": "Pedestrian",
+        "color_rgb": [
+          220,
+          20,
+          60
+        ]
+      },
+      {
+        "class_id": 13,
+        "class_name": "Rider",
+        "color_rgb": [
+          255,
+          0,
+          0
+        ]
+      },
+      {
+        "class_id": 14,
+        "class_name": "Car",
+        "color_rgb": [
+          0,
+          0,
+          142
+        ]
+      },
+      {
+        "class_id": 15,
+        "class_name": "Truck",
+        "color_rgb": [
+          0,
+          0,
+          70
+        ]
+      },
+      {
+        "class_id": 16,
+        "class_name": "Bus",
+        "color_rgb": [
+          0,
+          60,
+          100
+        ]
+      },
+      {
+        "class_id": 17,
+        "class_name": "Train",
+        "color_rgb": [
+          0,
+          80,
+          100
+        ]
+      },
+      {
+        "class_id": 18,
+        "class_name": "Motorcycle",
+        "color_rgb": [
+          0,
+          0,
+          230
+        ]
+      },
+      {
+        "class_id": 19,
+        "class_name": "Bicycle",
+        "color_rgb": [
+          119,
+          11,
+          32
+        ]
+      },
+      {
+        "class_id": 20,
+        "class_name": "Static",
+        "color_rgb": [
+          110,
+          190,
+          160
+        ]
+      },
+      {
+        "class_id": 21,
+        "class_name": "Dynamic",
+        "color_rgb": [
+          170,
+          120,
+          50
+        ]
+      },
+      {
+        "class_id": 22,
+        "class_name": "Other",
+        "color_rgb": [
+          55,
+          90,
+          80
+        ]
+      },
+      {
+        "class_id": 23,
+        "class_name": "Water",
+        "color_rgb": [
+          45,
+          60,
+          150
+        ]
+      },
+      {
+        "class_id": 24,
+        "class_name": "RoadLine",
+        "color_rgb": [
+          157,
+          234,
+          50
+        ]
+      },
+      {
+        "class_id": 25,
+        "class_name": "Ground",
+        "color_rgb": [
+          81,
+          0,
+          81
+        ]
+      },
+      {
+        "class_id": 26,
+        "class_name": "Bridge",
+        "color_rgb": [
+          150,
+          100,
+          100
+        ]
+      },
+      {
+        "class_id": 27,
+        "class_name": "RailTrack",
+        "color_rgb": [
+          230,
+          150,
+          140
+        ]
+      },
+      {
+        "class_id": 28,
+        "class_name": "GuardRail",
+        "color_rgb": [
+          180,
+          165,
+          180
+        ]
+      }
+    ],
+    "draw": [
+      "2d"
+    ],
+    "filters": {
+      "actors": [],
+      "actors_resolved": [],
+      "classes": [],
+      "classes_resolved": [],
+      "components": [],
+      "components_resolved": [],
+      "exclude_actors": [],
+      "exclude_actors_resolved": [],
+      "exclude_classes": [],
+      "exclude_classes_resolved": [],
+      "instances": [],
+      "instances_resolved": [],
+      "min_bbox_area": 0,
+      "min_pixels": 0
+    },
+    "frame_range": [
+      1,
+      300
+    ],
+    "label": [],
+    "mask_tint": false,
+    "partial": false,
+    "schema_version": 2,
+    "selection": "default-rgb",
+    "source_sensor": "SemanticSegmentationSensor",
+    "targets": [
+      {
+        "actor": "BP_TestSensor",
+        "alignment": "identical",
+        "annotations": 21,
+        "box_source": "raster",
+        "frames_available": 3,
+        "frames_dropped": 0,
+        "frames_processed": 3,
+        "frames_skipped": 0,
+        "kind": "scenecapture",
+        "overlay_missing": 0,
+        "overlay_stream": null,
+        "rows_culled_absent": 0,
+        "rows_culled_behind": 0,
+        "rows_culled_offscreen": 0,
+        "sensor": "SceneCaptureSensor",
+        "status": "ok",
+        "target": "BP_TestSensor/SceneCaptureSensor",
+        "target_stream": "rgb"
+      }
+    ],
+    "tolerance_ns": 0,
+    "totals": {
+      "annotations": 21,
+      "frames_dropped": 0,
+      "targets_error": 0,
+      "targets_ok": 1,
+      "targets_skipped": 0
+    }
+  },
+  "summaries": {
+    "BP_TestSensor/SceneCaptureSensor": {
+      "actor": "BP_TestSensor",
+      "filters": {
+        "actors": [],
+        "actors_resolved": [],
+        "classes": [],
+        "classes_resolved": [],
+        "components": [],
+        "components_resolved": [],
+        "exclude_actors": [],
+        "exclude_actors_resolved": [],
+        "exclude_classes": [],
+        "exclude_classes_resolved": [],
+        "instances": [],
+        "instances_resolved": [],
+        "min_bbox_area": 0,
+        "min_pixels": 0
+      },
+      "kind": "scenecapture",
+      "sensor": "SceneCaptureSensor",
+      "source_sensor": "SemanticSegmentationSensor",
+      "streams": {
+        "rgb": {
+          "alignment": "identical",
+          "annotations": 21,
+          "box_source": "raster",
+          "frames_available": 3,
+          "frames_dropped": 0,
+          "frames_processed": 3,
+          "frames_skipped": 0,
+          "image_size": [
+            640,
+            480
+          ],
+          "instances": {
+            "1": {
+              "actor_name": "CubeA2",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "2": {
+              "actor_name": "CubeA3",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "3": {
+              "actor_name": "CubeA4",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "4": {
+              "actor_name": "CubeA",
+              "class_id": 14,
+              "class_name": "Car"
+            },
+            "5": {
+              "actor_name": "BP_ConfigTester",
+              "class_id": 12,
+              "class_name": "Pedestrian"
+            },
+            "6": {
+              "actor_name": "SphereHot",
+              "class_id": 1,
+              "class_name": "Road"
+            },
+            "7": {
+              "actor_name": "SphereCold",
+              "class_id": 1,
+              "class_name": "Road"
+            },
+            "8": {
+              "actor_name": "Plane",
+              "class_id": 4,
+              "class_name": "Wall"
+            }
+          },
+          "overlay_missing": 0,
+          "overlay_stream": null,
+          "per_frame_counts": {
+            "1": 5,
+            "150": 8,
+            "300": 8
+          },
+          "rows_culled_absent": 0,
+          "rows_culled_behind": 0,
+          "rows_culled_offscreen": 0,
+          "status": "ok"
+        }
+      },
+      "target": "BP_TestSensor/SceneCaptureSensor",
+      "tolerance_ns": 0
+    }
+  },
+  "tree": [
+    "BP_TestSensor/SceneCaptureSensor/_summary.json",
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000001.json",
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000150.json",
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/000300.json",
+    "BP_TestSensor/SceneCaptureSensor/annotations/rgb/_frame_manifest.json",
+    "_index.json"
+  ]
+}

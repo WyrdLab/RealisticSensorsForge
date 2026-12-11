@@ -1,0 +1,81 @@
+{
+	"sensor_name": "DepthSensor",
+	"sensor_type": "ESensorType::RGBDepthCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 1024,
+		"height": 1024
+	},
+	"intrinsics":
+	{
+		"fx": 512,
+		"fy": 512,
+		"cx": 512,
+		"cy": 512,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			512,
+			0,
+			512,
+			0,
+			512,
+			512,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 3,
+	"is_hdr": true,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 2,
+	"depth_config":
+	{
+		"min_depth": 0,
+		"max_depth": 500,
+		"scale_mode": "EDepthScaleMode::Linear"
+	},
+	"rgb_exposure": 0,
+	"outputs": [
+		{
+			"enabled": true,
+			"subfolder": "raw",
+			"output_type": "EDepthSensorOutputType::DepthRawEXR"
+		},
+		{
+			"enabled": true,
+			"subfolder": "raw_colorized",
+			"output_type": "EDepthSensorOutputType::DepthColorized"
+		},
+		{
+			"enabled": true,
+			"subfolder": "rgb",
+			"output_type": "EDepthSensorOutputType::RGB",
+			"format": "EImageExportFormat::PNG"
+		}
+	],
+	"visualization_config":
+	{
+		"realtime_rt_enabled": true,
+		"near_color_rgb": [
+			255,
+			64,
+			0
+		],
+		"far_color_rgb": [
+			0,
+			64,
+			255
+		]
+	},
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"rgb",
+		"metadata"
+	],
+	"output_files": []
+}

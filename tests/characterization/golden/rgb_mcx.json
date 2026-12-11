@@ -1,0 +1,61 @@
+{
+  "csv": {
+    "frame_statistics.csv": {
+      "header": [
+        "frame",
+        "mean_brightness",
+        "std_brightness",
+        "sharpness",
+        "mean_r",
+        "mean_g",
+        "mean_b",
+        "std_r",
+        "std_g",
+        "std_b"
+      ],
+      "rows": 3
+    }
+  },
+  "manifests": {
+    "frames/temporal_diff/_frame_manifest.json": {
+      "frame_count": 2,
+      "frame_numbers": [
+        2,
+        3
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "temporal_diff",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "brightness": {
+      "max": 13.41,
+      "mean": 13.4,
+      "min": 13.39,
+      "std": 0.01
+    },
+    "frames_analyzed": 3,
+    "frames_dropped": 0,
+    "sharpness": {
+      "max": 122.56,
+      "mean": 118.82,
+      "min": 115.75
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "frame_statistics.csv",
+    "frames/temporal_diff/000002.png",
+    "frames/temporal_diff/000003.png",
+    "frames/temporal_diff/_frame_manifest.json"
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "schema_version": 2,
+  "instance_method": "dual_pass",
+  "instance_unit": "component",
+  "instance_count": 8,
+  "actor_count": 8,
+  "encoding": {
+    "R": "class_id",
+    "G": "instance_id_high",
+    "B": "instance_id_low",
+    "decode": "instance_id = G * 256 + B"
+  },
+  "actors": [
+    {
+      "actor_id": 1,
+      "actor_name": "CubeA2",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -730,
+          920,
+          210
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        50,
+        50
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        1
+      ]
+    },
+    {
+      "actor_id": 2,
+      "actor_name": "CubeA3",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -380,
+          920,
+          210
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        50,
+        50
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        2
+      ]
+    },
+    {
+      "actor_id": 3,
+      "actor_name": "CubeA4",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -710,
+          690,
+          510
+        ],
+        "rotation": [
+          0,
+          0,
+          39.000002034008546
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        70.32331788773183,
+        70.32331788773183
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        3
+      ]
+    },
+    {
+      "actor_id": 4,
+      "actor_name": "CubeA",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -430.3078399863315,
+          290.34335998475433,
+          209.86976000578284
+        ],
+        "rotation": [
+          -0.047359997897160604,
+          0,
+          -0.03551999842284203
+        ],
+        "scale": [
+          0.9994080000262856,
+          0.9994080000262856,
+          0.9994080000262856
+        ]
+      },
+      "bounding_box_extent": [
+        50.01171345205967,
+        50.00136909273819,
+        50.04265693423058
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          49.99999999999999,
+          49.99999999999999,
+          49.99999999999999
+        ]
+      },
+      "instance_ids": [
+        4
+      ]
+    },
+    {
+      "actor_id": 5,
+      "actor_name": "BP_ConfigTester",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -580,
+          700,
+          60
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        50,
+        50
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        5
+      ]
+    },
+    {
+      "actor_id": 6,
+      "actor_name": "SphereHot",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -730,
+          500,
+          340
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        50,
+        50
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        6
+      ]
+    },
+    {
+      "actor_id": 7,
+      "actor_name": "SphereCold",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -730,
+          240,
+          340
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        50,
+        50,
+        50
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "instance_ids": [
+        7
+      ]
+    },
+    {
+      "actor_id": 8,
+      "actor_name": "Plane",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -730,
+          0,
+          0
+        ],
+        "rotation": [
+          -90,
+          0,
+          0
+        ],
+        "scale": [
+          10,
+          100,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        1.1368683772161603e-13,
+        5000,
+        500.0000000000001
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          8.040613564774899e-15
+        ]
+      },
+      "instance_ids": [
+        8
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": 1,
+      "actor_id": 1,
+      "class_id": 14,
+      "class_name": "Car",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 2,
+      "actor_id": 2,
+      "class_id": 14,
+      "class_name": "Car",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 3,
+      "actor_id": 3,
+      "class_id": 14,
+      "class_name": "Car",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 4,
+      "actor_id": 4,
+      "class_id": 14,
+      "class_name": "Car",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          49.99999999999999,
+          49.99999999999999,
+          49.99999999999999
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 5,
+      "actor_id": 5,
+      "class_id": 12,
+      "class_name": "Pedestrian",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 6,
+      "actor_id": 6,
+      "class_id": 1,
+      "class_name": "Road",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 7,
+      "actor_id": 7,
+      "class_id": 1,
+      "class_name": "Road",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          3.814697265625e-06,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          50
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 8,
+      "actor_id": 8,
+      "class_id": 4,
+      "class_name": "Wall",
+      "registered_frame": 0,
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          50,
+          50,
+          8.040613564774899e-15
+        ]
+      },
+      "component_name": "StaticMeshComponent0",
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+	"frame": 3,
+	"timestamp_ns": 383333350,
+	"delta_time": 0.049999997019767761,
+	"world_time": 0.3333333432674408,
+	"extrinsics":
+	{
+		"position": [
+			0,
+			8.8888906539068557,
+			300
+		],
+		"rotation_pyr": [
+			0,
+			180,
+			-0
+		],
+		"forward_vector": [
+			-0.99999999999999956,
+			1.224646799147353e-16,
+			0
+		],
+		"transform_matrix_4x4": [
+			-0.99999999999999956,
+			1.224646799147353e-16,
+			0,
+			0,
+			-1.224646799147353e-16,
+			-0.99999999999999956,
+			0,
+			0,
+			0,
+			-0,
+			1,
+			0,
+			0,
+			8.8888906539068557,
+			300,
+			1
+		]
+	},
+	"dvs_stats":
+	{
+		"event_count": 33473,
+		"positive_events": 23172,
+		"negative_events": 10301,
+		"positive_ratio": 0.69225943088531494,
+		"pipeline_latency_frames": 2,
+		"capture_start_ns": 333333350,
+		"capture_end_ns": 383333350,
+		"capture_world_time": 0.3333333432674408
+	},
+	"output_files": [
+		"rgb/000003.png",
+		"raw/000003.csv",
+		"raw_colorized/000003.png"
+	]
+}

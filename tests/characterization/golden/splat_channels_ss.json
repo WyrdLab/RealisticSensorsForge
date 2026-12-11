@@ -1,0 +1,111 @@
+{
+  "csv": {},
+  "manifests": {},
+  "summary": {
+    "channels": {
+      "class": {
+        "aggregation": "categorical",
+        "coverage": 0.0,
+        "frames_paired": 0,
+        "frames_skipped": 3,
+        "params": {
+          "tolerance_ns": 0,
+          "z_tol_frac": 0.01,
+          "z_tol_min_cm": 2.0
+        },
+        "sensors": [],
+        "skipped": [
+          {
+            "actor": "BP_TestSensor",
+            "frame": 10,
+            "reason": "no partner frame",
+            "sensor": "SemanticSegmentationSensor"
+          },
+          {
+            "actor": "BP_TestSensor",
+            "frame": 11,
+            "reason": "no partner frame",
+            "sensor": "SemanticSegmentationSensor"
+          },
+          {
+            "actor": "BP_TestSensor",
+            "frame": 12,
+            "reason": "no partner frame",
+            "sensor": "SemanticSegmentationSensor"
+          }
+        ],
+        "skipped_actors": []
+      },
+      "rgb": {
+        "aggregation": "continuous",
+        "coverage": 0.992665,
+        "frames_paired": 3,
+        "frames_skipped": 0,
+        "params": {
+          "tolerance_ns": 0,
+          "z_tol_frac": 0.01,
+          "z_tol_min_cm": 2.0
+        },
+        "sensors": [
+          "BP_TestSensor/SceneCaptureSensor"
+        ],
+        "skipped": [],
+        "skipped_actors": []
+      },
+      "thermal": {
+        "aggregation": "continuous",
+        "coverage": 0.670975,
+        "frames_paired": 2,
+        "frames_skipped": 1,
+        "params": {
+          "tolerance_ns": 0,
+          "z_tol_frac": 0.01,
+          "z_tol_min_cm": 2.0
+        },
+        "sensors": [
+          "BP_TestSensor/ThermalSensor"
+        ],
+        "skipped": [
+          {
+            "actor": "BP_TestSensor",
+            "frame": 4,
+            "reason": "no partner frame",
+            "sensor": "ThermalSensor"
+          }
+        ],
+        "skipped_actors": []
+      }
+    },
+    "geometry_fingerprint": {
+      "count": 2863,
+      "sha256": "88bbedceda076596ab270f883f36ce2367482afaaf6f8a9f79bd3b50171b782e"
+    },
+    "ply": "seed.ply",
+    "report": {
+      "class": {
+        "frames": 0,
+        "metric": "match_fraction",
+        "overall": null
+      },
+      "rgb": {
+        "frames": 3,
+        "metric": "mae",
+        "overall": 6.007398
+      },
+      "thermal": {
+        "frames": 2,
+        "metric": "mae",
+        "overall": 0.454833
+      }
+    }
+  },
+  "tree": [
+    "baked_rgb.ply",
+    "channel_report.json",
+    "channels/class.npz",
+    "channels/rgb.npz",
+    "channels/thermal.npz",
+    "channels_manifest.json",
+    "splat_channels_summary.json"
+  ]
+}

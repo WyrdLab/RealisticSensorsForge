@@ -1,0 +1,113 @@
+{
+  "csv": {
+    "frame_statistics.csv": {
+      "header": [
+        "frame",
+        "min_depth",
+        "max_depth",
+        "mean_depth",
+        "std_depth",
+        "median_depth",
+        "valid_pixels",
+        "total_pixels",
+        "coverage"
+      ],
+      "rows": 3
+    }
+  },
+  "manifests": {
+    "frames/colorized/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        1,
+        2,
+        3
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "depth_colorized",
+      "timestamps_present": true
+    },
+    "frames/coverage/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        1,
+        2,
+        3
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "depth_coverage",
+      "timestamps_present": true
+    },
+    "frames/edges/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        1,
+        2,
+        3
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "depth_edges",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "coverage": {
+      "max": 0.688542,
+      "mean": 0.688441,
+      "min": 0.688333
+    },
+    "depth_range_used": {
+      "max": 1000,
+      "min": 0
+    },
+    "depth_stats": {
+      "global_max": 759.5,
+      "global_min": 381.0,
+      "mean_of_means": 647.07,
+      "std_of_means": 0.08
+    },
+    "frames_analyzed": 3,
+    "frames_dropped": 0,
+    "frames_empty": 0
+  },
+  "tree": [
+    "_summary.json",
+    "frame_statistics.csv",
+    "frames/colorized/000001.png",
+    "frames/colorized/000002.png",
+    "frames/colorized/000003.png",
+    "frames/colorized/_frame_manifest.json",
+    "frames/coverage/000001.png",
+    "frames/coverage/000002.png",
+    "frames/coverage/000003.png",
+    "frames/coverage/_frame_manifest.json",
+    "frames/edges/000001.png",
+    "frames/edges/000002.png",
+    "frames/edges/000003.png",
+    "frames/edges/_frame_manifest.json"
+  ]
+}

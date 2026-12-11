@@ -1,0 +1,42 @@
+{
+	"sensor_name": "SceneCaptureSensor",
+	"sensor_type": "ESensorType::RGBCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 640,
+		"height": 480
+	},
+	"intrinsics":
+	{
+		"fx": 320,
+		"fy": 320,
+		"cx": 320,
+		"cy": 240,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			320,
+			0,
+			320,
+			0,
+			320,
+			240,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 2,
+	"is_hdr": false,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 2,
+	"output":
+	{
+		"enabled": true,
+		"subfolder": "rgb",
+		"format": "EImageExportFormat::PNG"
+	},
+	"output_files": []
+}

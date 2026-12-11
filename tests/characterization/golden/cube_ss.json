@@ -1,0 +1,116 @@
+{
+  "csv": {
+    "frame_statistics.csv": {
+      "header": [
+        "frame",
+        "brightness_PosX",
+        "brightness_NegX",
+        "brightness_PosY",
+        "brightness_NegY",
+        "brightness_PosZ",
+        "brightness_NegZ",
+        "sharpness_PosX",
+        "sharpness_NegX",
+        "sharpness_PosY",
+        "sharpness_NegY",
+        "sharpness_PosZ",
+        "sharpness_NegZ",
+        "mean_seam_diff"
+      ],
+      "rows": 3
+    }
+  },
+  "manifests": {
+    "frames/cross/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        0,
+        1,
+        2
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "cross_layout",
+      "timestamps_present": true
+    },
+    "frames/equirectangular/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        0,
+        1,
+        2
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "equirectangular",
+      "timestamps_present": true
+    },
+    "frames/strip/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        0,
+        1,
+        2
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "face_strip",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "equirect_width": 2048,
+    "face_size": 512,
+    "frames_analyzed": 3,
+    "frames_dropped": 0,
+    "mean_face_brightness": {
+      "NegX": 166.63,
+      "NegY": 170.05,
+      "NegZ": 169.27,
+      "PosX": 160.23,
+      "PosY": 161.69,
+      "PosZ": 144.81
+    },
+    "seam_quality": {
+      "max": 9.93,
+      "mean": 9.88
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "frame_statistics.csv",
+    "frames/cross/000000.png",
+    "frames/cross/000001.png",
+    "frames/cross/000002.png",
+    "frames/cross/_frame_manifest.json",
+    "frames/equirectangular/000000.png",
+    "frames/equirectangular/000001.png",
+    "frames/equirectangular/000002.png",
+    "frames/equirectangular/_frame_manifest.json",
+    "frames/strip/000000.png",
+    "frames/strip/000001.png",
+    "frames/strip/000002.png",
+    "frames/strip/_frame_manifest.json"
+  ]
+}

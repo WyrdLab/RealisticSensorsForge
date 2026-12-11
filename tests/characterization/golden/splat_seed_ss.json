@@ -1,0 +1,53 @@
+{
+  "csv": {},
+  "manifests": {},
+  "summary": {
+    "bounds_m": [
+      [
+        -7.54,
+        -7.314675,
+        0.007156
+      ],
+      [
+        -3.814615,
+        7.085626,
+        5.8055
+      ]
+    ],
+    "counts": {
+      "frames": 3,
+      "points": 2863,
+      "raw_points": 39648,
+      "sensors": 1
+    },
+    "geometry_fingerprint": {
+      "count": 2863,
+      "sha256": "88bbedceda076596ab270f883f36ce2367482afaaf6f8a9f79bd3b50171b782e"
+    },
+    "params": {
+      "end": null,
+      "max_frames": 0,
+      "opacity": 0.9,
+      "scale_factor": 0.5,
+      "start": null,
+      "stride": 4,
+      "voxel_cm": 20.0
+    },
+    "sensors": [
+      {
+        "actor": "BP_TestSensor",
+        "frames": [
+          1,
+          2,
+          3
+        ],
+        "sensor": "DepthSensor"
+      }
+    ],
+    "world_frame": "right-handed metres (Phi: UE LH cm, Y-flip + /100)"
+  },
+  "tree": [
+    "seed.ply",
+    "splat_seed_summary.json"
+  ]
+}

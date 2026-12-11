@@ -1,0 +1,84 @@
+{
+	"frame": 95,
+	"capture_start_ns": 3383333509,
+	"capture_end_ns": 3383333509,
+	"actors": [
+		{
+			"name": "BoundaryCam",
+			"class": "CineCameraActor",
+			"transform":
+			{
+				"position": [
+					126.66666666666669,
+					0,
+					125
+				],
+				"rotation_pyr": [
+					-20,
+					0,
+					-0
+				],
+				"scale": [
+					1,
+					1,
+					1
+				]
+			},
+			"forward_vector": [
+				0.93969262078590843,
+				0,
+				-0.34202014332566871
+			],
+			"bounding_box":
+			{
+				"origin": [
+					126.66666666666674,
+					0,
+					125
+				],
+				"extent": [
+					1010,
+					1010,
+					1010
+				]
+			},
+			"bounding_box_local":
+			{
+				"center": [
+					0,
+					0,
+					0
+				],
+				"extent": [
+					1010,
+					1010,
+					1010
+				]
+			},
+			"velocity":
+			{
+				"linear": [
+					99.999994999999686,
+					0,
+					0
+				],
+				"angular": [
+					0,
+					0,
+					0
+				]
+			}
+		}
+	],
+	"properties":
+	{
+		"rs":
+		{
+			"context":
+			{
+				"phase": "settling",
+				"trial": "t02"
+			}
+		}
+	}
+}

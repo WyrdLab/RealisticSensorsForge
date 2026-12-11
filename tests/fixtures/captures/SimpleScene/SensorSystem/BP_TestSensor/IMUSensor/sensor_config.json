@@ -1,0 +1,40 @@
+{
+	"sensor_name": "IMUSensor",
+	"sensor_type": "ESensorType::IMU",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"metadata_subfolder": "metadata",
+	"imu_config":
+	{
+		"include_gravity": true,
+		"gravity_magnitude": 9.8066501617431641,
+		"accelerometer_noise":
+		{
+			"white_noise_sigma": 0,
+			"constant_bias": [
+				0,
+				0,
+				0
+			]
+		},
+		"gyroscope_noise":
+		{
+			"white_noise_sigma": 0,
+			"constant_bias": [
+				0,
+				0,
+				0
+			]
+		}
+	},
+	"csv_flush_interval": 100,
+	"units":
+	{
+		"accelerometer": "m/s^2",
+		"gyroscope": "rad/s",
+		"timestamp": "nanoseconds",
+		"coordinate_frame": "sensor_body (local)"
+	},
+	"output_files": []
+}

@@ -1,0 +1,103 @@
+{
+	"sensor_name": "SemanticSegmentationSensor",
+	"sensor_type": "ESensorType::SemanticCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 1024,
+		"height": 1024
+	},
+	"intrinsics":
+	{
+		"fx": 512,
+		"fy": 512,
+		"cx": 512,
+		"cy": 512,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			512,
+			0,
+			512,
+			0,
+			512,
+			512,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 8,
+	"is_hdr": true,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 3,
+	"semantic_config":
+	{
+		"palette": "",
+		"class_list": [
+			{
+				"class_id": 0,
+				"class_name": "None",
+				"color_rgb": [
+					0,
+					0,
+					0
+				]
+			},
+			{
+				"class_id": 1,
+				"class_name": "Can",
+				"color_rgb": [
+					58,
+					230,
+					105
+				]
+			},
+			{
+				"class_id": 2,
+				"class_name": "Wall",
+				"color_rgb": [
+					152,
+					58,
+					230
+				]
+			}
+		],
+		"outputs": [
+			{
+				"enabled": true,
+				"subfolder": "raw",
+				"output_type": "ESemanticOutputType::ClassID",
+				"format": "EImageExportFormat::PNG"
+			},
+			{
+				"enabled": true,
+				"subfolder": "raw_colorized",
+				"output_type": "ESemanticOutputType::Colorized",
+				"format": "EImageExportFormat::PNG"
+			},
+			{
+				"enabled": true,
+				"subfolder": "raw_instance",
+				"output_type": "ESemanticOutputType::InstanceID",
+				"format": "EImageExportFormat::PNG"
+			}
+		],
+		"stencil_material": "/RealisticSensors/Materials/MI_SemanticStencil.MI_SemanticStencil",
+		"realtime_rt_enabled": true,
+		"auto_label_on_init": true,
+		"auto_label_tag_prefix": "RS_Seg=",
+		"instance_output_enabled": true,
+		"instance_count": 4,
+		"auto_track_instances": true,
+		"instance_method": "dual_pass"
+	},
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"raw_instance",
+		"metadata"
+	],
+	"output_files": []
+}

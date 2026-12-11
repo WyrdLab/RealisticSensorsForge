@@ -1,0 +1,472 @@
+{
+  "csv": {},
+  "manifests": {
+    "cumulative_timing/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "density_map/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "event_frame/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "event_rate/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "event_tensor_preview/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "ghost_trail/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "inter_event_interval/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "polarity_distribution/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "polarity_frame/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "polarity_frame_neg/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "polarity_frame_pos/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "spatiotemporal_slice/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "statistics_panel/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "time_surface/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "timestamp_histogram/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    },
+    "voxel_grid/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "dvs",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "aggregate": {
+      "centroid": {
+        "drift_std": 7.97,
+        "x_mean": 294.1,
+        "y_mean": 298.5
+      },
+      "coverage_percent": {
+        "mean": 5.48,
+        "std": 1.53
+      },
+      "events": {
+        "max": 47680,
+        "mean": 37351.3,
+        "median": 33473.0,
+        "min": 30901,
+        "std": 7378.6
+      },
+      "polarity_ratio": {
+        "mean": 0.7095,
+        "std": 0.1054
+      }
+    },
+    "anomalies": {
+      "empty_frames": 0,
+      "event_spike_frames": 0,
+      "polarity_imbalanced_frames": 1
+    },
+    "frames_dropped": 0,
+    "per_frame": [
+      {
+        "centroid": [
+          320.7,
+          312.2
+        ],
+        "coverage": 7.44,
+        "duration_us": 40909.1,
+        "events": 47680,
+        "frame": 2,
+        "is_empty": false,
+        "is_polarity_imbalanced": true,
+        "is_spike": false,
+        "negative": 7325,
+        "polarity_ratio": 0.8464,
+        "positive": 40355
+      },
+      {
+        "centroid": [
+          284.7,
+          293.8
+        ],
+        "coverage": 5.28,
+        "duration_us": 42101.9,
+        "events": 33473,
+        "frame": 3,
+        "is_empty": false,
+        "is_polarity_imbalanced": false,
+        "is_spike": false,
+        "negative": 10301,
+        "polarity_ratio": 0.6923,
+        "positive": 23172
+      },
+      {
+        "centroid": [
+          276.8,
+          289.4
+        ],
+        "coverage": 3.72,
+        "duration_us": 42179.9,
+        "events": 30901,
+        "frame": 4,
+        "is_empty": false,
+        "is_polarity_imbalanced": false,
+        "is_spike": false,
+        "negative": 12674,
+        "polarity_ratio": 0.5899,
+        "positive": 18227
+      }
+    ],
+    "recording_info": {
+      "num_frames": 3,
+      "resolution": [
+        640,
+        480
+      ],
+      "total_events": 112054
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "_summary.png",
+    "cumulative_timing/000002.png",
+    "cumulative_timing/000003.png",
+    "cumulative_timing/000004.png",
+    "cumulative_timing/_frame_manifest.json",
+    "density_map/000002.png",
+    "density_map/000003.png",
+    "density_map/000004.png",
+    "density_map/_frame_manifest.json",
+    "event_frame/000002.png",
+    "event_frame/000003.png",
+    "event_frame/000004.png",
+    "event_frame/_frame_manifest.json",
+    "event_rate/000002.png",
+    "event_rate/000003.png",
+    "event_rate/000004.png",
+    "event_rate/_frame_manifest.json",
+    "event_tensor_preview/000002.png",
+    "event_tensor_preview/000003.png",
+    "event_tensor_preview/000004.png",
+    "event_tensor_preview/_frame_manifest.json",
+    "ghost_trail/000002.png",
+    "ghost_trail/000003.png",
+    "ghost_trail/000004.png",
+    "ghost_trail/_frame_manifest.json",
+    "inter_event_interval/000002.png",
+    "inter_event_interval/000003.png",
+    "inter_event_interval/000004.png",
+    "inter_event_interval/_frame_manifest.json",
+    "polarity_distribution/000002.png",
+    "polarity_distribution/000003.png",
+    "polarity_distribution/000004.png",
+    "polarity_distribution/_frame_manifest.json",
+    "polarity_frame/000002.png",
+    "polarity_frame/000003.png",
+    "polarity_frame/000004.png",
+    "polarity_frame/_frame_manifest.json",
+    "polarity_frame_neg/000002.png",
+    "polarity_frame_neg/000003.png",
+    "polarity_frame_neg/000004.png",
+    "polarity_frame_neg/_frame_manifest.json",
+    "polarity_frame_pos/000002.png",
+    "polarity_frame_pos/000003.png",
+    "polarity_frame_pos/000004.png",
+    "polarity_frame_pos/_frame_manifest.json",
+    "spatiotemporal_slice/000002.png",
+    "spatiotemporal_slice/000003.png",
+    "spatiotemporal_slice/000004.png",
+    "spatiotemporal_slice/_frame_manifest.json",
+    "statistics_panel/000002.png",
+    "statistics_panel/000003.png",
+    "statistics_panel/000004.png",
+    "statistics_panel/_frame_manifest.json",
+    "summary/centroid_drift.png",
+    "summary/cumulative_activity.png",
+    "summary/event_count.png",
+    "summary/pixel_coverage.png",
+    "summary/polarity_balance.png",
+    "summary/statistics.json",
+    "summary/statistics.png",
+    "time_surface/000002.png",
+    "time_surface/000003.png",
+    "time_surface/000004.png",
+    "time_surface/_frame_manifest.json",
+    "timestamp_histogram/000002.png",
+    "timestamp_histogram/000003.png",
+    "timestamp_histogram/000004.png",
+    "timestamp_histogram/_frame_manifest.json",
+    "voxel_grid/000002.png",
+    "voxel_grid/000003.png",
+    "voxel_grid/000004.png",
+    "voxel_grid/_frame_manifest.json"
+  ]
+}

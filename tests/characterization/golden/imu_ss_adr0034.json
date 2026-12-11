@@ -1,0 +1,68 @@
+{
+  "csv": {},
+  "manifests": {},
+  "summary": {
+    "accel_mag_mean": 9.9216,
+    "accel_x_max": 0.0,
+    "accel_x_mean": 0.0,
+    "accel_x_min": 0.0,
+    "accel_x_std": 0.0,
+    "accel_y_max": 31.310676,
+    "accel_y_mean": 0.00254,
+    "accel_y_min": -2.844542,
+    "accel_y_std": 1.879491,
+    "accel_z_max": 9.80665,
+    "accel_z_mean": 9.80665,
+    "accel_z_min": 9.80665,
+    "accel_z_std": 0.0,
+    "capture_end_ns_max": 10151315741,
+    "capture_start_ns_min": 183333345,
+    "dead_reckoning_displacement_m": 0.2982,
+    "duration_s": 9.918,
+    "dynamic_mag_max": 31.3081,
+    "dynamic_mag_mean": 0.7029,
+    "gravity_estimate": [
+      0.0,
+      0.0025,
+      9.8066
+    ],
+    "gravity_magnitude": 9.8067,
+    "gyro_mag_mean": 0.0,
+    "gyro_x_max": 0.0,
+    "gyro_x_mean": -1e-06,
+    "gyro_x_min": -1e-06,
+    "gyro_x_std": 0.0,
+    "gyro_y_max": -0.0,
+    "gyro_y_mean": 0.0,
+    "gyro_y_min": -0.0,
+    "gyro_y_std": 0.0,
+    "gyro_z_max": 0.0,
+    "gyro_z_mean": 0.0,
+    "gyro_z_min": 0.0,
+    "gyro_z_std": 0.0,
+    "jerk_mag_max": 3751.9021,
+    "jerk_mag_mean": 18.4334,
+    "motion_event_count": 1,
+    "motion_event_threshold": 4.1891,
+    "motion_events": [
+      {
+        "peak_mag": 31.3081,
+        "t_end_s": 2.8417,
+        "t_peak_s": 2.8417,
+        "t_start_s": 2.8417
+      }
+    ],
+    "n_samples": 420,
+    "sample_rate_hz": 120.0
+  },
+  "tree": [
+    "_summary.json",
+    "_summary.png",
+    "sequence/accel_timeseries.png",
+    "sequence/frequency_spectrum.png",
+    "sequence/gyro_timeseries.png",
+    "sequence/jerk.png",
+    "sequence/magnitude.png",
+    "sequence/trajectory_2d.png"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "csv": {},
+  "manifests": {
+    "sweeps/_frame_manifest.json": {
+      "frame_count": 4,
+      "frame_numbers": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "lidar",
+      "timestamps_present": true
+    }
+  },
+  "summary": null,
+  "tree": [
+    "_summary.png",
+    "pipeline_config.json",
+    "processed/processing.json",
+    "processed/sweep_000000.npz",
+    "processed/sweep_000001.npz",
+    "sweeps/000000.png",
+    "sweeps/000001.png",
+    "sweeps/_frame_manifest.json"
+  ]
+}

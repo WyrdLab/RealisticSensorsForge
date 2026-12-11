@@ -1,0 +1,90 @@
+{
+	"frame": 3,
+	"capture_start_ns": 5395978624,
+	"capture_end_ns": 5395978624,
+	"actors": [],
+	"removed":
+	{
+		"actors": [],
+		"components": []
+	},
+	"properties":
+	{
+		"rs":
+		{
+			"context":
+			{
+			},
+			"environment":
+			{
+				"volumes":
+				{
+					"WeatherEnvironmentVolume":
+					{
+						"authored":
+						{
+							"climate":
+							{
+								"air_temperature_mean_c": 22,
+								"air_temperature_peak_hour_h": 15,
+								"air_temperature_range_c": 9,
+								"clear_sky_model": "humidity",
+								"clear_sky_temperature_c": 8,
+								"convection_coefficient_w_per_m2k": 4,
+								"solar_bulk_gain_c": 40,
+								"solar_surface_gain_c": 40
+							},
+							"weather":
+							{
+								"air_temperature_c": null,
+								"cloud_cover_frac": 0,
+								"humidity_pct": 60,
+								"precipitation_rate_mm_per_h": 0,
+								"wind_velocity_m_per_s": [
+									1.5,
+									0,
+									0
+								]
+							}
+						},
+						"overrides":
+						{
+						}
+					}
+				},
+				"world":
+				{
+					"authored":
+					{
+						"climate":
+						{
+							"air_temperature_mean_c": 20,
+							"air_temperature_peak_hour_h": 15,
+							"air_temperature_range_c": 10,
+							"clear_sky_model": "humidity",
+							"clear_sky_temperature_c": -10,
+							"convection_coefficient_w_per_m2k": 4,
+							"solar_bulk_gain_c": 35,
+							"solar_surface_gain_c": 35
+						},
+						"weather":
+						{
+							"air_temperature_c": null,
+							"cloud_cover_frac": 0,
+							"humidity_pct": 50,
+							"precipitation_rate_mm_per_h": 0,
+							"wind_velocity_m_per_s": [
+								0,
+								0,
+								0
+							]
+						}
+					},
+					"overrides":
+					{
+					}
+				}
+			}
+		}
+	}
+}

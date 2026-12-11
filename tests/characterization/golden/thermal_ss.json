@@ -1,0 +1,70 @@
+{
+  "csv": {
+    "frame_statistics.csv": {
+      "header": [
+        "frame",
+        "min_temp_c",
+        "max_temp_c",
+        "mean_temp_c",
+        "std_temp_c",
+        "median_temp_c"
+      ],
+      "rows": 3
+    }
+  },
+  "manifests": {
+    "frames/colorized/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "thermal_colorized",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "color_range": {
+      "log_scale": true,
+      "max_c": 1638.6053,
+      "min_c": 7.7565
+    },
+    "frames_analyzed": 3,
+    "frames_dropped": 0,
+    "frames_empty": 0,
+    "sensor_config": {
+      "ambient_temperature_c": 20.0,
+      "display_range": [
+        -10,
+        50
+      ],
+      "netd_c": 0.05,
+      "sky_temperature_c": -40.0,
+      "sky_view_factor": 0.3
+    },
+    "temperature_stats": {
+      "global_max_c": 1638.6053,
+      "global_min_c": 7.7565,
+      "mean_of_means_c": 38.3083,
+      "std_of_means_c": 0.0517
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "frame_statistics.csv",
+    "frames/colorized/000002.png",
+    "frames/colorized/000003.png",
+    "frames/colorized/000004.png",
+    "frames/colorized/_frame_manifest.json"
+  ]
+}

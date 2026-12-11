@@ -1,0 +1,42 @@
+{
+  "record": {
+    "counts": {
+      "in_frame": 7061,
+      "in_front": 12284,
+      "total": 19879
+    },
+    "intrinsics": {
+      "cx": 320,
+      "cy": 240,
+      "fx": 320,
+      "fy": 320
+    },
+    "lidar_capture_end_ns": 266666680,
+    "lidar_frame": 1,
+    "lidar_frames": [
+      0,
+      1
+    ],
+    "lidar_sweep": {
+      "azimuth_deg": [
+        0,
+        360
+      ],
+      "sweep_complete": true,
+      "sweep_id": 0
+    },
+    "mode": "full_sweep",
+    "resolution": {
+      "height": 480,
+      "width": 640
+    },
+    "rgb_capture_end_ns": 266666680,
+    "rgb_frame": 1,
+    "timestamp_delta_ns": 0,
+    "tolerance_ns": 33333335
+  },
+  "tree": [
+    "lidar_rgb_projection/000001.png",
+    "projection.json"
+  ]
+}

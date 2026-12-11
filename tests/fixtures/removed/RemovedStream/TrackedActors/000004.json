@@ -1,0 +1,243 @@
+{
+	"frame": 4,
+	"capture_start_ns": 5752299535,
+	"capture_end_ns": 5752299535,
+	"actors": [
+		{
+			"name": "L00_Car",
+			"class": "StaticMeshActor",
+			"transform":
+			{
+				"position": [
+					1080,
+					-650,
+					-25
+				],
+				"rotation_pyr": [
+					0,
+					0,
+					-0
+				],
+				"scale": [
+					1.6000000000000001,
+					4.2000000000000002,
+					2.5
+				]
+			},
+			"forward_vector": [
+				1,
+				0,
+				0
+			],
+			"bounding_box":
+			{
+				"origin": [
+					1067.5,
+					-650,
+					15
+				],
+				"extent": [
+					92.5,
+					210,
+					165
+				]
+			},
+			"bounding_box_local":
+			{
+				"center": [
+					-7.8125,
+					0,
+					16
+				],
+				"extent": [
+					57.8125,
+					50,
+					66
+				]
+			},
+			"velocity":
+			{
+				"linear": [
+					0,
+					0,
+					0
+				],
+				"angular": [
+					0,
+					0,
+					0
+				]
+			},
+			"components": [
+				{
+					"instance_id": 320,
+					"bounding_box_local":
+					{
+						"center": [
+							0,
+							0,
+							0
+						],
+						"extent": [
+							50,
+							50,
+							50
+						]
+					},
+					"relative_transform":
+					{
+						"location": [
+							0,
+							0,
+							66
+						],
+						"rotation_pyr": [
+							0,
+							0,
+							-0
+						],
+						"scale": [
+							0.75000000000000011,
+							0.71428571428571419,
+							0.32000000000000006
+						]
+					}
+				},
+				{
+					"instance_id": 319,
+					"bounding_box_local":
+					{
+						"center": [
+							0,
+							0,
+							0
+						],
+						"extent": [
+							50,
+							50,
+							50
+						]
+					},
+					"relative_transform":
+					{
+						"location": [
+							-59.375,
+							0,
+							-38
+						],
+						"rotation_pyr": [
+							0,
+							0,
+							-0
+						],
+						"scale": [
+							0.125,
+							0.90476190476190466,
+							0.23999999999999999
+						]
+					}
+				}
+			]
+		}
+	],
+	"removed":
+	{
+		"actors": [],
+		"components": [
+			{
+				"actor": "L00_Car",
+				"instance_id": 6,
+				"reason": "untagged"
+			},
+			{
+				"actor": "L00_Car",
+				"instance_id": 7,
+				"reason": "reclassified"
+			},
+			{
+				"actor": "L00_Car",
+				"instance_id": 8,
+				"reason": "reclassified"
+			}
+		]
+	},
+	"properties":
+	{
+		"rs":
+		{
+			"context":
+			{
+			},
+			"environment":
+			{
+				"volumes":
+				{
+					"WeatherEnvironmentVolume":
+					{
+						"authored":
+						{
+							"climate":
+							{
+								"air_temperature_mean_c": 22,
+								"air_temperature_peak_hour_h": 15,
+								"air_temperature_range_c": 9,
+								"clear_sky_model": "humidity",
+								"clear_sky_temperature_c": 8,
+								"convection_coefficient_w_per_m2k": 4,
+								"solar_bulk_gain_c": 40,
+								"solar_surface_gain_c": 40
+							},
+							"weather":
+							{
+								"air_temperature_c": null,
+								"cloud_cover_frac": 0,
+								"humidity_pct": 60,
+								"precipitation_rate_mm_per_h": 0,
+								"wind_velocity_m_per_s": [
+									1.5,
+									0,
+									0
+								]
+							}
+						},
+						"overrides":
+						{
+						}
+					}
+				},
+				"world":
+				{
+					"authored":
+					{
+						"climate":
+						{
+							"air_temperature_mean_c": 20,
+							"air_temperature_peak_hour_h": 15,
+							"air_temperature_range_c": 10,
+							"clear_sky_model": "humidity",
+							"clear_sky_temperature_c": -10,
+							"convection_coefficient_w_per_m2k": 4,
+							"solar_bulk_gain_c": 35,
+							"solar_surface_gain_c": 35
+						},
+						"weather":
+						{
+							"air_temperature_c": null,
+							"cloud_cover_frac": 0,
+							"humidity_pct": 50,
+							"precipitation_rate_mm_per_h": 0,
+							"wind_velocity_m_per_s": [
+								0,
+								0,
+								0
+							]
+						}
+					},
+					"overrides":
+					{
+					}
+				}
+			}
+		}
+	}
+}

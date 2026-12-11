@@ -1,0 +1,57 @@
+{
+	"frame": 3,
+	"timestamp_ns": 383333350,
+	"delta_time": 0.05000000074505806,
+	"world_time": 0.3333333432674408,
+	"extrinsics":
+	{
+		"position": [
+			0,
+			8.8888906539068557,
+			300
+		],
+		"rotation_pyr": [
+			0,
+			180,
+			-0
+		],
+		"forward_vector": [
+			-0.99999999999999956,
+			1.224646799147353e-16,
+			0
+		],
+		"transform_matrix_4x4": [
+			-0.99999999999999956,
+			1.224646799147353e-16,
+			0,
+			0,
+			-1.224646799147353e-16,
+			-0.99999999999999956,
+			0,
+			0,
+			0,
+			-0,
+			1,
+			0,
+			0,
+			8.8888906539068557,
+			300,
+			1
+		]
+	},
+	"lidar":
+	{
+		"point_count": 10396,
+		"channels": 16,
+		"max_range_m": 100,
+		"sweep_id": 1,
+		"sweep_complete": true,
+		"rotation_angle_start_deg": 180,
+		"rotation_angle_end_deg": 360,
+		"rotation_frequency_hz": 10
+	},
+	"output_files": [
+		"raw/000003.csv",
+		"raw_labeled/000003.label"
+	]
+}

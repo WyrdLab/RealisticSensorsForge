@@ -1,0 +1,164 @@
+{
+  "csv": {},
+  "manifests": {
+    "frames/class/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        10,
+        11,
+        12
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "segmentation_class",
+      "timestamps_present": true
+    },
+    "frames/instance/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        10,
+        11,
+        12
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "segmentation_instance",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "classes": {
+      "0": {
+        "avg_percent": 85.82,
+        "avg_pixels": 899888.7,
+        "class_name": "None",
+        "max_pixels": 900045,
+        "min_pixels": 899736,
+        "std_pixels": 126.2
+      },
+      "1": {
+        "avg_percent": 0.63,
+        "avg_pixels": 6589.3,
+        "class_name": "Can",
+        "max_pixels": 6742,
+        "min_pixels": 6433,
+        "std_pixels": 126.2
+      },
+      "2": {
+        "avg_percent": 13.55,
+        "avg_pixels": 142098.0,
+        "class_name": "Wall",
+        "max_pixels": 142098,
+        "min_pixels": 142098,
+        "std_pixels": 0.0
+      }
+    },
+    "frame_instance_counts": {
+      "max": 4,
+      "min": 4
+    },
+    "frames_dropped": 0,
+    "instances": {
+      "1": {
+        "actor_name": "",
+        "avg_pixels": 136598.0,
+        "class_id": 0,
+        "class_name": "",
+        "frame_range": [
+          10,
+          12
+        ],
+        "frames_visible": 3,
+        "max_pixels": 136598,
+        "registered_frame": null
+      },
+      "2": {
+        "actor_name": "",
+        "avg_pixels": 5500.0,
+        "class_id": 0,
+        "class_name": "",
+        "frame_range": [
+          10,
+          12
+        ],
+        "frames_visible": 3,
+        "max_pixels": 5500,
+        "registered_frame": null
+      },
+      "3": {
+        "actor_name": "",
+        "avg_pixels": 2022.7,
+        "class_id": 0,
+        "class_name": "",
+        "frame_range": [
+          10,
+          12
+        ],
+        "frames_visible": 3,
+        "max_pixels": 2030,
+        "registered_frame": null
+      },
+      "4": {
+        "actor_name": "",
+        "avg_pixels": 4566.7,
+        "class_id": 0,
+        "class_name": "",
+        "frame_range": [
+          10,
+          12
+        ],
+        "frames_visible": 3,
+        "max_pixels": 4724,
+        "registered_frame": null
+      }
+    },
+    "recording_info": {
+      "frame_range": [
+        10,
+        12
+      ],
+      "has_timestamps": true,
+      "image_size": [
+        1024,
+        1024
+      ],
+      "num_frames": 3,
+      "time_range_s": [
+        0.5667,
+        0.6333
+      ],
+      "total_pixels_per_frame": 1048576
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "_summary.png",
+    "frames/class/000010.png",
+    "frames/class/000011.png",
+    "frames/class/000012.png",
+    "frames/class/_frame_manifest.json",
+    "frames/instance/000010.png",
+    "frames/instance/000011.png",
+    "frames/instance/000012.png",
+    "frames/instance/_frame_manifest.json",
+    "sequence/class_distribution.png",
+    "sequence/class_timeseries.png",
+    "sequence/instance_count.png",
+    "sequence/instance_coverage.png",
+    "sequence/instance_visibility.png"
+  ]
+}

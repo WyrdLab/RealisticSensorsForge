@@ -1,0 +1,17 @@
+{
+    "output": "../../../../../Saved/RealisticSensors/temp/multicamera_overview.mp4",
+    "grid": "2x4",
+    "save_frames": true,
+    "cell": "320x320",
+    "fps": 30,
+    "cells": [
+        ["../../../../../Saved/RealisticSensors/MultiCamera/BP_TestSensor_XAxis/SceneCaptureSensor/rgb", "X-Axis RGB"],
+        ["../../../../../Saved/RealisticSensors/temp/XAxis/depth/frames/colorized", "X-Axis Depth"],
+        ["../../../../../Saved/RealisticSensors/temp/XAxis/segmentation/frames/class", "X-Axis Class"],
+        ["../../../../../Saved/RealisticSensors/temp/XAxis/segmentation/frames/instance", "X-Axis Instance"],
+        ["../../../../../Saved/RealisticSensors/MultiCamera/BP_TestSensor_YAxis/SceneCaptureSensor/rgb", "Y-Axis RGB"],
+        ["../../../../../Saved/RealisticSensors/temp/YAxis/depth/frames/colorized", "Y-Axis Depth"],
+        ["../../../../../Saved/RealisticSensors/temp/YAxis/segmentation/frames/class", "Y-Axis Class"],
+        ["../../../../../Saved/RealisticSensors/temp/YAxis/segmentation/frames/instance", "Y-Axis Instance"]
+    ]
+}

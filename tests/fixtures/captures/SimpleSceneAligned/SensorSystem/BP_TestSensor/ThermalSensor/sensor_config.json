@@ -1,0 +1,321 @@
+{
+	"sensor_name": "ThermalSensor",
+	"sensor_type": "ESensorType::ThermalCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 640,
+		"height": 480
+	},
+	"intrinsics":
+	{
+		"fx": 320,
+		"fy": 320,
+		"cx": 320,
+		"cy": 240,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			320,
+			0,
+			320,
+			0,
+			320,
+			240,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 8,
+	"is_hdr": true,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 3,
+	"thermal_config":
+	{
+		"palette": "CARLA",
+		"class_list": [
+			{
+				"class_id": 0,
+				"class_name": "None",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104
+			},
+			{
+				"class_id": 1,
+				"class_name": "Road",
+				"emissivity": 0.93000000715255737,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.85000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Asphalt"
+			},
+			{
+				"class_id": 2,
+				"class_name": "Sidewalk",
+				"emissivity": 0.9100000262260437,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.60000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Concrete"
+			},
+			{
+				"class_id": 3,
+				"class_name": "Building",
+				"emissivity": 0.9100000262260437,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.60000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Concrete"
+			},
+			{
+				"class_id": 4,
+				"class_name": "Wall",
+				"emissivity": 0.93000000715255737,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104,
+				"thermal_preset": "EThermalMaterialPreset::Brick"
+			},
+			{
+				"class_id": 5,
+				"class_name": "Fence",
+				"emissivity": 0.89999997615814209,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.60000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Wood"
+			},
+			{
+				"class_id": 6,
+				"class_name": "Pole",
+				"emissivity": 0.10000000149011612,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.40000000596046448,
+				"thermal_preset": "EThermalMaterialPreset::SteelPolished"
+			},
+			{
+				"class_id": 7,
+				"class_name": "TrafficLight",
+				"emissivity": 0.92000001668930054,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.5,
+				"thermal_preset": "EThermalMaterialPreset::Plastic"
+			},
+			{
+				"class_id": 8,
+				"class_name": "TrafficSign",
+				"emissivity": 0.25,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.40000000596046448,
+				"thermal_preset": "EThermalMaterialPreset::AluminumOxidized"
+			},
+			{
+				"class_id": 9,
+				"class_name": "Vegetation",
+				"emissivity": 0.97000002861022949,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.75,
+				"thermal_preset": "EThermalMaterialPreset::Vegetation"
+			},
+			{
+				"class_id": 10,
+				"class_name": "Terrain",
+				"emissivity": 0.93000000715255737,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104,
+				"thermal_preset": "EThermalMaterialPreset::Soil"
+			},
+			{
+				"class_id": 11,
+				"class_name": "Sky",
+				"emissivity": 1,
+				"fixed_temperature": true,
+				"temperature_c": -40,
+				"solar_absorptivity": 0,
+				"thermal_preset": "EThermalMaterialPreset::SkyLWIR"
+			},
+			{
+				"class_id": 12,
+				"class_name": "Pedestrian",
+				"emissivity": 0.98000001907348633,
+				"fixed_temperature": true,
+				"temperature_c": 37,
+				"solar_absorptivity": 0,
+				"thermal_preset": "EThermalMaterialPreset::Skin"
+			},
+			{
+				"class_id": 13,
+				"class_name": "Rider",
+				"emissivity": 0.98000001907348633,
+				"fixed_temperature": true,
+				"temperature_c": 37,
+				"solar_absorptivity": 0,
+				"thermal_preset": "EThermalMaterialPreset::Skin"
+			},
+			{
+				"class_id": 14,
+				"class_name": "Car",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.89999997615814209,
+				"thermal_preset": "EThermalMaterialPreset::PaintBlack"
+			},
+			{
+				"class_id": 15,
+				"class_name": "Truck",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.89999997615814209,
+				"thermal_preset": "EThermalMaterialPreset::PaintBlack"
+			},
+			{
+				"class_id": 16,
+				"class_name": "Bus",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.89999997615814209,
+				"thermal_preset": "EThermalMaterialPreset::PaintBlack"
+			},
+			{
+				"class_id": 17,
+				"class_name": "Train",
+				"emissivity": 0.80000001192092896,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104,
+				"thermal_preset": "EThermalMaterialPreset::SteelOxidized"
+			},
+			{
+				"class_id": 18,
+				"class_name": "Motorcycle",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.89999997615814209,
+				"thermal_preset": "EThermalMaterialPreset::PaintBlack"
+			},
+			{
+				"class_id": 19,
+				"class_name": "Bicycle",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.89999997615814209,
+				"thermal_preset": "EThermalMaterialPreset::Rubber"
+			},
+			{
+				"class_id": 20,
+				"class_name": "Static",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104
+			},
+			{
+				"class_id": 21,
+				"class_name": "Dynamic",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104
+			},
+			{
+				"class_id": 22,
+				"class_name": "Other",
+				"emissivity": 0.94999998807907104,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104
+			},
+			{
+				"class_id": 23,
+				"class_name": "Water",
+				"emissivity": 0.95999997854232788,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.059999998658895493,
+				"thermal_preset": "EThermalMaterialPreset::Water"
+			},
+			{
+				"class_id": 24,
+				"class_name": "RoadLine",
+				"emissivity": 0.93000000715255737,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.85000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Asphalt"
+			},
+			{
+				"class_id": 25,
+				"class_name": "Ground",
+				"emissivity": 0.93000000715255737,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.69999998807907104,
+				"thermal_preset": "EThermalMaterialPreset::Soil"
+			},
+			{
+				"class_id": 26,
+				"class_name": "Bridge",
+				"emissivity": 0.9100000262260437,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.60000002384185791,
+				"thermal_preset": "EThermalMaterialPreset::Concrete"
+			},
+			{
+				"class_id": 27,
+				"class_name": "RailTrack",
+				"emissivity": 0.10000000149011612,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.40000000596046448,
+				"thermal_preset": "EThermalMaterialPreset::SteelPolished"
+			},
+			{
+				"class_id": 28,
+				"class_name": "GuardRail",
+				"emissivity": 0.10000000149011612,
+				"fixed_temperature": false,
+				"solar_absorptivity": 0.40000000596046448,
+				"thermal_preset": "EThermalMaterialPreset::SteelPolished"
+			}
+		],
+		"environment_at_init":
+		{
+			"air_temperature_c": 20,
+			"sky_temperature_c": -40,
+			"solar_surface_gain_c": 15,
+			"solar_bulk_gain_c": 20,
+			"sky_openness": 0.30000001192092896,
+			"cloud_cover": 0,
+			"convection_coeff_w_m2k": 4,
+			"note": "resolved from UThermalWorldSubsystem (volume stack -> DefaultClimateProfile) at sensor location at init"
+		},
+		"min_display_temp_c": -10,
+		"max_display_temp_c": 50,
+		"color_palette": "EThermalColorPalette::Rainbow",
+		"netd_c": 0
+	},
+	"outputs": [
+		{
+			"enabled": true,
+			"subfolder": "raw",
+			"output_type": "EThermalOutputType::TemperatureRawEXR"
+		},
+		{
+			"enabled": true,
+			"subfolder": "raw_colorized",
+			"output_type": "EThermalOutputType::Colorized",
+			"format": "EImageExportFormat::PNG"
+		}
+	],
+	"realtime_rt_enabled": true,
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"metadata"
+	],
+	"stencil_allocations": [
+		{
+			"allocated_stencil_id": 255,
+			"original_stencil_id": 1,
+			"actor_name": "StaticMeshActor_UAID_3CECEFCBAF84D3C002_1262443385",
+			"original_class": "Road"
+		},
+		{
+			"allocated_stencil_id": 254,
+			"original_stencil_id": 1,
+			"actor_name": "StaticMeshActor_UAID_3CECEFCBAF84D3C002_1629654386",
+			"original_class": "Road"
+		}
+	],
+	"output_files": []
+}

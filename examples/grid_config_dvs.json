@@ -1,0 +1,12 @@
+{
+    "output": "../../temp/converted_all/viz/overview.mp4",
+    "grid": "2x1",
+    "save_frames": true,
+    "cell": "320x320",
+    "duration": 55.42,
+    "fps": 30,
+    "cells": [
+        ["../../temp/converted_all/viz/density_map", "Density Map"],
+        ["../../temp/converted_all/viz/event_frame", "Event Frame"]
+    ]
+}

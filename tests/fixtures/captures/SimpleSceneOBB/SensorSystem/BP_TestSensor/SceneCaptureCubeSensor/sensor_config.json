@@ -1,0 +1,89 @@
+{
+	"sensor_name": "SceneCaptureCubeSensor",
+	"sensor_type": "ESensorType::RGBCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"metadata_subfolder": "metadata",
+	"face_resolution": 512,
+	"fov_deg": 90,
+	"num_faces": 6,
+	"face_intrinsics":
+	{
+		"fx": 256,
+		"fy": 256,
+		"cx": 256,
+		"cy": 256,
+		"width": 512,
+		"height": 512
+	},
+	"faces": [
+		{
+			"name": "PosX",
+			"subfolder": "rgb_PosX",
+			"rotation_offset":
+			{
+				"pitch": 0,
+				"yaw": 180,
+				"roll": 0
+			}
+		},
+		{
+			"name": "NegX",
+			"subfolder": "rgb_NegX",
+			"rotation_offset":
+			{
+				"pitch": 0,
+				"yaw": 0,
+				"roll": 0
+			}
+		},
+		{
+			"name": "PosY",
+			"subfolder": "rgb_PosY",
+			"rotation_offset":
+			{
+				"pitch": 0,
+				"yaw": -90,
+				"roll": 0
+			}
+		},
+		{
+			"name": "NegY",
+			"subfolder": "rgb_NegY",
+			"rotation_offset":
+			{
+				"pitch": 0,
+				"yaw": 90,
+				"roll": 0
+			}
+		},
+		{
+			"name": "PosZ",
+			"subfolder": "rgb_PosZ",
+			"rotation_offset":
+			{
+				"pitch": 90,
+				"yaw": 0,
+				"roll": 0
+			}
+		},
+		{
+			"name": "NegZ",
+			"subfolder": "rgb_NegZ",
+			"rotation_offset":
+			{
+				"pitch": -90,
+				"yaw": 0,
+				"roll": 0
+			}
+		}
+	],
+	"output":
+	{
+		"enabled": true,
+		"base_subfolder": "rgb",
+		"format": "EImageExportFormat::PNG"
+	},
+	"output_files": []
+}

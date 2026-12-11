@@ -1,0 +1,24 @@
+{
+    "output": "../../temp/converted_raw/viz/overview.mp4",
+    "grid": "4x4",
+    "save_frames": true,
+    "cell": "320x320",
+    "duration": 55.42,
+    "fps": 30,
+    "cells": [
+        ["../../temp/converted_raw/viz/composite", "Composite"],
+        ["../../temp/converted_raw/viz/cumulative_timing", "Cumulative Timing"],
+        ["../../temp/converted_raw/viz/density_map", "Density Map"],
+        ["../../temp/converted_raw/viz/event_frame", "Event Frame"],
+        ["../../temp/converted_raw/viz/event_rate", "Event Rate"],
+        ["../../temp/converted_raw/viz/event_tensor_preview", "Event Tensor Preview"],
+        ["../../temp/converted_raw/viz/inter_event_interval", "Inter-Event Interval"],
+        ["../../temp/converted_raw/viz/polarity_distribution", "Polarity Distribution"],
+        ["../../temp/converted_raw/viz/polarity_frame", "Polarity Frame"],
+        ["../../temp/converted_raw/viz/spatiotemporal_slice", "Spatiotempoeral Slice"],
+        ["../../temp/converted_raw/viz/statistics_panel", "Statistics"],
+        ["../../temp/converted_raw/viz/time_surface", "Time Surface"],
+        ["../../temp/converted_raw/viz/timestamp_histogram", "Timestamp Histogram"],
+        ["../../temp/converted_raw/viz/voxel_grid", "Voxel Grid"]
+    ]
+}

@@ -1,0 +1,60 @@
+{
+	"sensor_name": "OpticalFlowSensor",
+	"sensor_type": "ESensorType::OpticalFlowCamera",
+	"control_mode": "ESensorControlMode::WorldPriority",
+	"export_sensor_config": true,
+	"export_frame_metadata": true,
+	"resolution":
+	{
+		"width": 640,
+		"height": 480
+	},
+	"intrinsics":
+	{
+		"fx": 320,
+		"fy": 320,
+		"cx": 320,
+		"cy": 240,
+		"fov_degrees": 90,
+		"camera_matrix": [
+			320,
+			0,
+			320,
+			0,
+			320,
+			240,
+			0,
+			0,
+			1
+		]
+	},
+	"capture_source": 8,
+	"is_hdr": true,
+	"async_readback_enabled": true,
+	"async_warmup_frames": 3,
+	"optical_flow_config":
+	{
+		"max_flow_uv": 0.5,
+		"flow_material": "/RealisticSensors/Materials/MI_OpticalFlow.MI_OpticalFlow"
+	},
+	"outputs": [
+		{
+			"enabled": true,
+			"subfolder": "raw",
+			"output_type": "EOpticalFlowOutputType::FlowRawEXR"
+		},
+		{
+			"enabled": true,
+			"subfolder": "raw_colorized",
+			"output_type": "EOpticalFlowOutputType::FlowColorized",
+			"format": "EImageExportFormat::PNG"
+		}
+	],
+	"realtime_rt_enabled": true,
+	"output_subfolders": [
+		"raw",
+		"raw_colorized",
+		"metadata"
+	],
+	"output_files": []
+}

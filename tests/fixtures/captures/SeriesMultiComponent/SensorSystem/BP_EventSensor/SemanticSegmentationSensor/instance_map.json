@@ -1,0 +1,3166 @@
+{
+  "schema_version": 2,
+  "instance_method": "dual_pass",
+  "instance_unit": "component",
+  "instance_count": 43,
+  "actor_count": 30,
+  "encoding": {
+    "R": "class_id",
+    "G": "instance_id_high",
+    "B": "instance_id_low",
+    "decode": "instance_id = G * 256 + B"
+  },
+  "actors": [
+    {
+      "actor_id": 1,
+      "actor_name": "SM_Background1_Tower02",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -520,
+          -2690,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      "bounding_box_extent": [
+        929.51123046875,
+        931.2266235351562,
+        671.42626953125
+      ],
+      "bounding_box_local": {
+        "center": [
+          0.780029296875,
+          2.6502685546875,
+          1342.8525390625
+        ],
+        "extent": [
+          1859.0224609375,
+          1862.4532470703125,
+          1342.8525390625
+        ]
+      },
+      "instance_ids": [
+        1
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 2,
+      "actor_name": "SM_Barrier02",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2850,
+          350,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        10.57145881652832,
+        10.571464538574219,
+        49.445701599121094
+      ],
+      "bounding_box_local": {
+        "center": [
+          -9.5367431640625e-07,
+          1.1444091796875e-05,
+          49.84883117675781
+        ],
+        "extent": [
+          10.57145881652832,
+          10.571464538574219,
+          49.445701599121094
+        ]
+      },
+      "instance_ids": [
+        2
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 3,
+      "actor_name": "SM_Barrier3",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2830,
+          -360,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        10.57145881652832,
+        10.571464538574219,
+        49.445701599121094
+      ],
+      "bounding_box_local": {
+        "center": [
+          -9.5367431640625e-07,
+          1.1444091796875e-05,
+          49.84883117675781
+        ],
+        "extent": [
+          10.57145881652832,
+          10.571464538574219,
+          49.445701599121094
+        ]
+      },
+      "instance_ids": [
+        3
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 4,
+      "actor_name": "SM_Barrier11",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2790,
+          320,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        25.54696273803711,
+        139.07131958007812,
+        82.57328033447266
+      ],
+      "bounding_box_local": {
+        "center": [
+          0.028835296630859375,
+          -133.12939453125,
+          81.69623565673828
+        ],
+        "extent": [
+          25.54696273803711,
+          139.07131958007812,
+          82.57328033447266
+        ]
+      },
+      "instance_ids": [
+        4
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 5,
+      "actor_name": "SM_Barrier12",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2790,
+          -50,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        25.54696273803711,
+        139.07131958007812,
+        82.57328033447266
+      ],
+      "bounding_box_local": {
+        "center": [
+          0.028835296630859375,
+          -133.12939453125,
+          81.69623565673828
+        ],
+        "extent": [
+          25.54696273803711,
+          139.07131958007812,
+          82.57328033447266
+        ]
+      },
+      "instance_ids": [
+        5
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 10,
+      "actor_name": "SK_ConstructionTruck01FullyRigged",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -6695.969892876451,
+          3496.4362984228155,
+          0
+        ],
+        "rotation": [
+          0,
+          -86.28290332235458,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        166.44597152827737,
+        385.0975788116939,
+        163.32982833149072
+      ],
+      "bounding_box_local": {
+        "center": [
+          -10.00185775756836,
+          -0.949920654296875,
+          152.01573746440772
+        ],
+        "extent": [
+          376.6629333496094,
+          142.32629394531253,
+          163.32982833149072
+        ]
+      },
+      "instance_ids": [
+        10
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 11,
+      "actor_name": "SK_MCarS01_Body",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -6923.894975249069,
+          -2911.4094314427375,
+          -1.468025825758027e-07
+        ],
+        "rotation": [
+          -2.081327465930372e-08,
+          92.95052870319495,
+          -1.4810611873229578e-24
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        118.41568965702754,
+        222.89010619997453,
+        76.42385372949144
+      ],
+      "bounding_box_local": {
+        "center": [
+          1.5163965225219727,
+          -0.9510841369628906,
+          75.28584934744838
+        ],
+        "extent": [
+          217.65269959656365,
+          107.35461807250977,
+          76.42385365042689
+        ]
+      },
+      "instance_ids": [
+        11
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 12,
+      "actor_name": "SM_TreeWind",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1768.9783200340412,
+          1184.9841836053047,
+          -0.7819959960792175
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        468.66021728515625,
+        457.6153869628906,
+        642.7716565132141
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        12
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 13,
+      "actor_name": "SM_TreeWind2",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          911.4170628742363,
+          1184.9841882015353,
+          -0.7819960000000492
+        ],
+        "rotation": [
+          0,
+          19.99999984507266,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "bounding_box_extent": [
+        477.528181877218,
+        472.24722896512594,
+        514.2173252105713
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        13
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 14,
+      "actor_name": "SM_TreeWind3",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          55.89449868608153,
+          1184.984186919241,
+          -0.7819960000000492
+        ],
+        "rotation": [
+          0,
+          -49.99999961268173,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "bounding_box_extent": [
+        586.6224349779443,
+        587.8476506134646,
+        578.4944908618927
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        14
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 15,
+      "actor_name": "SM_TreeWind4",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -833.7537870609394,
+          1184.9841902472094,
+          -0.7819960000000492
+        ],
+        "rotation": [
+          0,
+          -49.99999961268173,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "bounding_box_extent": [
+        521.4421644248393,
+        522.5312449897465,
+        514.2173252105713
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        15
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 16,
+      "actor_name": "SM_TreeWind5",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -1776.5611630909634,
+          1184.9841892314935,
+          -0.7819960000000492
+        ],
+        "rotation": [
+          0,
+          -49.99999961268173,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        651.8027055310492,
+        653.1640562371829,
+        642.7716565132141
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        16
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 17,
+      "actor_name": "SM_TreeWind6",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -2470.120873861286,
+          824.6034180251172,
+          -0.781996
+        ],
+        "rotation": [
+          0,
+          19.99999984507266,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "bounding_box_extent": [
+        537.2192046118703,
+        531.2781325857668,
+        578.4944908618927
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        17
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 18,
+      "actor_name": "SM_TreeWind7",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -3129.602748579734,
+          199.25213152247625,
+          -0.781996
+        ],
+        "rotation": [
+          0,
+          9.999999922536334,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        541.0042930299942,
+        532.045173138726,
+        642.7716565132141
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        18
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 19,
+      "actor_name": "SM_TreeWind8",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -3360.626481266755,
+          -706.6555142674172,
+          -0.781996
+        ],
+        "rotation": [
+          0,
+          -109.99999914789966,
+          0
+        ],
+        "scale": [
+          0.9,
+          0.9,
+          0.9
+        ]
+      },
+      "bounding_box_extent": [
+        531.2781294769175,
+        537.2192016580493,
+        578.4944908618927
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        19
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 20,
+      "actor_name": "SM_TreeWind9",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -3471.8353922859196,
+          -1732.441078942328,
+          -0.781996
+        ],
+        "rotation": [
+          0,
+          69.99999945775444,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        590.3090396606835,
+        596.9102306285452,
+        642.7716565132141
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        20
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 21,
+      "actor_name": "SM_TreeWind10",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          -3444.6295331935353,
+          -2690.245251102493,
+          -0.781996
+        ],
+        "rotation": [
+          0,
+          99.99999922536328,
+          0
+        ],
+        "scale": [
+          0.8,
+          0.8,
+          0.8
+        ]
+      },
+      "bounding_box_extent": [
+        425.63613479170954,
+        432.80343082927493,
+        514.2173252105713
+      ],
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "instance_ids": [
+        21
+      ],
+      "tracked_frames": null,
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 76,
+      "actor_name": "Cylinder_36",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2150,
+          -958,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        92.17151367187489,
+        40.23359985351567,
+        23.76000000000001
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          23.759999999999987
+        ],
+        "extent": [
+          40.23359985351562,
+          92.17151367187499,
+          23.76000000000001
+        ]
+      },
+      "instance_ids": [
+        111,
+        112
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 77,
+      "actor_name": "Cylinder_35",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2150,
+          -873,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        92.17151367187489,
+        40.23359985351567,
+        23.76000000000001
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          23.759999999999987
+        ],
+        "extent": [
+          40.23359985351562,
+          92.17151367187499,
+          23.76000000000001
+        ]
+      },
+      "instance_ids": [
+        113,
+        114
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 249,
+      "actor_name": "Cylinder_0000",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1284,
+          -958,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        445,
+        446
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 260,
+      "actor_name": "Cylinder_0010",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1581,
+          -873,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        466,
+        467
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 261,
+      "actor_name": "Cylinder_0011",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1581,
+          -958,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        468,
+        469
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 272,
+      "actor_name": "Cylinder_0021",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1876,
+          -873,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        489,
+        490
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 273,
+      "actor_name": "Cylinder_0022",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1876,
+          -958,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        491,
+        492
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 274,
+      "actor_name": "Cylinder_0023",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          1876,
+          -1043,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        493,
+        494
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 286,
+      "actor_name": "Cylinder_0034",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2428,
+          -873,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        516,
+        517
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 299,
+      "actor_name": "Cylinder_0045",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2683,
+          -873,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        540,
+        541
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 300,
+      "actor_name": "Cylinder_0046",
+      "registered_frame": 0,
+      "initial_transform": {
+        "location": [
+          2683,
+          -958,
+          0
+        ],
+        "rotation": [
+          0,
+          -90.00000000000001,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        40.23359985351567,
+        42.65760131835938
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          42.657601318359355
+        ],
+        "extent": [
+          40.23359985351562,
+          103.02240234375,
+          42.65760131835938
+        ]
+      },
+      "instance_ids": [
+        542,
+        543
+      ],
+      "tracked_frames": {
+        "first": 0,
+        "last": 449
+      },
+      "periods": [
+        {
+          "start_frame": 0,
+          "end_frame": 450,
+          "end_reason": null
+        }
+      ]
+    },
+    {
+      "actor_id": 807,
+      "actor_name": "BP_Cylinder0",
+      "registered_frame": 210,
+      "initial_transform": {
+        "location": [
+          3250.000001703515,
+          -820.6299972534181,
+          68.02185088023543
+        ],
+        "rotation": [
+          0,
+          89.99999999999993,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        103.02240234374995,
+        37.795198974609434,
+        37.795202636718756
+      ],
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          37.79519897460937,
+          103.02240234375,
+          37.79520263671875
+        ]
+      },
+      "instance_ids": [
+        1424
+      ],
+      "tracked_frames": {
+        "first": 210,
+        "last": 447
+      },
+      "periods": [
+        {
+          "start_frame": 210,
+          "end_frame": 448,
+          "end_reason": "destroyed"
+        }
+      ]
+    },
+    {
+      "actor_id": 808,
+      "actor_name": "Vehicle_run1",
+      "registered_frame": 210,
+      "initial_transform": {
+        "location": [
+          3250,
+          -1000,
+          70
+        ],
+        "rotation": [
+          0,
+          89.99999999999999,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "bounding_box_extent": [
+        80.08518981933594,
+        190.59379645960087,
+        165.3565379101783
+      ],
+      "bounding_box_local": {
+        "center": [
+          74.84266594274268,
+          0.08520337460959126,
+          113.00838747434318
+        ],
+        "extent": [
+          190.59379645960067,
+          80.08518981933598,
+          165.3565379101783
+        ]
+      },
+      "instance_ids": [
+        1425,
+        1426,
+        1427
+      ],
+      "tracked_frames": {
+        "first": 210,
+        "last": 447
+      },
+      "periods": [
+        {
+          "start_frame": 210,
+          "end_frame": 448,
+          "end_reason": "destroyed"
+        }
+      ]
+    }
+  ],
+  "instances": [
+    {
+      "instance_id": 1,
+      "actor_id": 1,
+      "class_id": 14,
+      "class_name": "Building",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          0.780029296875,
+          2.6502685546875,
+          1342.8525390625
+        ],
+        "extent": [
+          1859.0224609375,
+          1862.4532470703125,
+          1342.8525390625
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 2,
+      "actor_id": 2,
+      "class_id": 15,
+      "class_name": "Fence",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -9.5367431640625e-07,
+          1.1444091796875e-05,
+          49.84883117675781
+        ],
+        "extent": [
+          10.57145881652832,
+          10.571464538574219,
+          49.445701599121094
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 3,
+      "actor_id": 3,
+      "class_id": 15,
+      "class_name": "Fence",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -9.5367431640625e-07,
+          1.1444091796875e-05,
+          49.84883117675781
+        ],
+        "extent": [
+          10.57145881652832,
+          10.571464538574219,
+          49.445701599121094
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 4,
+      "actor_id": 4,
+      "class_id": 15,
+      "class_name": "Fence",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          0.028835296630859375,
+          -133.12939453125,
+          81.69623565673828
+        ],
+        "extent": [
+          25.54696273803711,
+          139.07131958007812,
+          82.57328033447266
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 5,
+      "actor_id": 5,
+      "class_id": 15,
+      "class_name": "Fence",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          0.028835296630859375,
+          -133.12939453125,
+          81.69623565673828
+        ],
+        "extent": [
+          25.54696273803711,
+          139.07131958007812,
+          82.57328033447266
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 10,
+      "actor_id": 10,
+      "class_id": 9,
+      "class_name": "Truck",
+      "registered_frame": 0,
+      "component_name": "SkeletalMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -10.00185775756836,
+          -0.949920654296875,
+          152.01573746440772
+        ],
+        "extent": [
+          376.6629333496094,
+          142.32629394531253,
+          163.32982833149072
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 11,
+      "actor_id": 11,
+      "class_id": 10,
+      "class_name": "Car",
+      "registered_frame": 0,
+      "component_name": "SkeletalMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          1.5163965225219727,
+          -0.9510841369628906,
+          75.28584934744838
+        ],
+        "extent": [
+          217.65269959656365,
+          107.35461807250977,
+          76.42385365042689
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 12,
+      "actor_id": 12,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 13,
+      "actor_id": 13,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 14,
+      "actor_id": 14,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 15,
+      "actor_id": 15,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 16,
+      "actor_id": 16,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 17,
+      "actor_id": 17,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 18,
+      "actor_id": 18,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 19,
+      "actor_id": 19,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 20,
+      "actor_id": 20,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 21,
+      "actor_id": 21,
+      "class_id": 11,
+      "class_name": "Tree",
+      "registered_frame": 0,
+      "component_name": "StaticMeshComponent0",
+      "bounding_box_local": {
+        "center": [
+          -28.293182373046875,
+          -29.435791015625,
+          636.4813952445984
+        ],
+        "extent": [
+          468.66021728515625,
+          457.6153869628906,
+          642.7716565132141
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 111,
+      "actor_id": 76,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 112,
+      "actor_id": 76,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          0,
+          0,
+          0
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 113,
+      "actor_id": 77,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 114,
+      "actor_id": 77,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          0,
+          0,
+          0
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 445,
+      "actor_id": 249,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 446,
+      "actor_id": 249,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 466,
+      "actor_id": 260,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 467,
+      "actor_id": 260,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 468,
+      "actor_id": 261,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 469,
+      "actor_id": 261,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 489,
+      "actor_id": 272,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 490,
+      "actor_id": 272,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 491,
+      "actor_id": 273,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 492,
+      "actor_id": 273,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 493,
+      "actor_id": 274,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 494,
+      "actor_id": 274,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 516,
+      "actor_id": 286,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 517,
+      "actor_id": 286,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 540,
+      "actor_id": 299,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 541,
+      "actor_id": 299,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 542,
+      "actor_id": 300,
+      "class_id": 6,
+      "class_name": "Block_Wood",
+      "registered_frame": 0,
+      "component_name": "Blocks",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          15.239998817443837
+        ],
+        "extent": [
+          41.90999984741211,
+          96.01199340820312,
+          15.239998817443858
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 543,
+      "actor_id": 300,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 0,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          47.519999999999996
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 1424,
+      "actor_id": 807,
+      "class_id": 1,
+      "class_name": "Cylinder_30B",
+      "registered_frame": 210,
+      "component_name": "Cylinder",
+      "bounding_box_local": {
+        "center": [
+          0,
+          0,
+          0
+        ],
+        "extent": [
+          39.369998931884766,
+          107.31500244140625,
+          39.37000274658203
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          0.96,
+          0.96,
+          0.96
+        ]
+      }
+    },
+    {
+      "instance_id": 1425,
+      "actor_id": 808,
+      "class_id": 16,
+      "class_name": "Pallet",
+      "registered_frame": 210,
+      "component_name": "PalletMesh",
+      "bounding_box_local": {
+        "center": [
+          0.218231201171875,
+          0.085205078125,
+          7.499998569488525
+        ],
+        "extent": [
+          60.218231201171875,
+          80.08518981933594,
+          7.500000953674316
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          204.99999999999994,
+          -1.7035149255661963e-06,
+          -52.34814805164933
+        ],
+        "rotation": [
+          0,
+          -4.4527765540489235e-14,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 1426,
+      "actor_id": 808,
+      "class_id": 8,
+      "class_name": "ForkLiftForks",
+      "registered_frame": 210,
+      "component_name": "SM_Fork",
+      "bounding_box_local": {
+        "center": [
+          -7.2479248046875e-05,
+          -61.90723419189453,
+          49.76018524169922
+        ],
+        "extent": [
+          59.696781158447266,
+          67.76807403564453,
+          65.72184753417969
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          129.99999999999991,
+          -1.5818354768271092e-06,
+          -29.348148051649332
+        ],
+        "rotation": [
+          0,
+          89.99999930282691,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "instance_id": 1427,
+      "actor_id": 808,
+      "class_id": 7,
+      "class_name": "ForkLift",
+      "registered_frame": 210,
+      "component_name": "SkeletalMesh",
+      "bounding_box_local": {
+        "center": [
+          4.476428106989289,
+          -0.6716961626231353,
+          185.17842292785645
+        ],
+        "extent": [
+          120.22755862384726,
+          64.09867557445735,
+          163.18650245666504
+        ]
+      },
+      "relative_transform": {
+        "location": [
+          0,
+          0,
+          -70
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  ]
+}

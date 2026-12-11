@@ -1,0 +1,27 @@
+# rsforge's suite and its docstring gate in hosted CI (testbed plan 2.4 step 1), as AGENTS.md runs them: pytest, and
+# scripts/docs_gate.sh (ruff and pydoclint on src/, the tools pinned through --with). rsforge has no mypy gate: its
+# mypy is a watch only (pyproject.toml [tool.mypy]), so it is not run here.
+# TODO(2.4 step 6): call the org's reusable scan workflow once the org exists
+name: ci
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: astral-sh/setup-uv@v6
+      - name: Sync
+        run: uv sync --locked --extra all --python 3.12
+      - name: pytest
+        run: uv run --locked --extra all pytest -q
+      - name: docs gate
+        run: uv run --locked --extra all --with ruff==0.17.0 --with pydoclint==0.11.1 bash scripts/docs_gate.sh

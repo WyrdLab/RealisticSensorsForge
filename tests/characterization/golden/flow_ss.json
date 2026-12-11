@@ -1,0 +1,109 @@
+{
+  "csv": {},
+  "manifests": {
+    "frames/colorized/_frame_manifest.json": {
+      "frame_count": 3,
+      "frame_numbers": [
+        2,
+        3,
+        4
+      ],
+      "has_intrinsics": false,
+      "row_keys": [
+        "capture_end_ns",
+        "capture_start_ns",
+        "files",
+        "frame_number",
+        "pose"
+      ],
+      "schema_version": 3,
+      "sensor_type": "flow",
+      "timestamps_present": true
+    }
+  },
+  "summary": {
+    "frame_stats": [
+      {
+        "frame": 2,
+        "image_size": [
+          640,
+          480
+        ],
+        "max_magnitude": 2.5,
+        "mean_dx": 1.004465,
+        "mean_dy": 0.0,
+        "mean_magnitude": 1.004465,
+        "median_magnitude": 1.25,
+        "p95_magnitude": 2.1875,
+        "p99_magnitude": 2.5,
+        "std_magnitude": 0.738001,
+        "timestamp": 0.3,
+        "zero_fraction": 0.311553
+      },
+      {
+        "frame": 3,
+        "image_size": [
+          640,
+          480
+        ],
+        "max_magnitude": 2.8125,
+        "mean_dx": 1.066779,
+        "mean_dy": 0.0,
+        "mean_magnitude": 1.066779,
+        "median_magnitude": 1.25,
+        "p95_magnitude": 2.5,
+        "p99_magnitude": 2.8125,
+        "std_magnitude": 0.813872,
+        "timestamp": 0.333333,
+        "zero_fraction": 0.311667
+      },
+      {
+        "frame": 4,
+        "image_size": [
+          640,
+          480
+        ],
+        "max_magnitude": 2.8125,
+        "mean_dx": 1.250081,
+        "mean_dy": 0.0,
+        "mean_magnitude": 1.250081,
+        "median_magnitude": 1.5625,
+        "p95_magnitude": 2.8125,
+        "p99_magnitude": 2.8125,
+        "std_magnitude": 0.910771,
+        "timestamp": 0.366667,
+        "zero_fraction": 0.311803
+      }
+    ],
+    "frames_dropped": 0,
+    "recording_info": {
+      "flow_format": "exr",
+      "image_size": [
+        640,
+        480
+      ],
+      "num_frames": 3,
+      "time_range_s": [
+        0.3,
+        0.366667
+      ]
+    },
+    "temporal_consistency": {
+      "max_change": 0.183303,
+      "mean_change": 0.122808
+    }
+  },
+  "tree": [
+    "_summary.json",
+    "_summary.png",
+    "frames/colorized/000002.png",
+    "frames/colorized/000003.png",
+    "frames/colorized/000004.png",
+    "frames/colorized/_frame_manifest.json",
+    "sequence/direction_rose.png",
+    "sequence/direction_timeseries.png",
+    "sequence/magnitude_histogram.png",
+    "sequence/magnitude_timeseries.png",
+    "sequence/temporal_consistency.png"
+  ]
+}
